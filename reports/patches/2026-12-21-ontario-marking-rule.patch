@@ -1,0 +1,53 @@
+diff --git a/src/content/pages/seo-gap-pages-ar.ts b/src/content/pages/seo-gap-pages-ar.ts
+index 44d68ec..ce9fd90 100644
+--- a/src/content/pages/seo-gap-pages-ar.ts
++++ b/src/content/pages/seo-gap-pages-ar.ts
+@@ -136,7 +136,7 @@ export const seoGapPagesAr: Record<string, SeoGapPageContent> = {
+       title: 'فهم حساب التفاضل وهندسة المتجهات في ثلاثة أبعاد',
+       paragraphs: [
+         'يطلب مقرر MCV4U من الطالب أمرين صعبين في مقرر واحد: التفاضل والمتجهات في ثلاثة أبعاد. كثير من الطلاب المتفوقين في MHF4U يخسرون درجات في مسائل القيم القصوى والرموز وهندسة المتجهات. يعمل مدرسونا في حصص فردية وفق خطة المعلم في المدرسة، ويعالجون فجوات الجبر التي تسبب خسارة الدرجات، ويتدرّبون مع الطالب على نوع الأسئلة الذي تستخدمه اختباراته. احجز حصة تجريبية مجانية لمدة 60 دقيقة لمعرفة مستوى ابنك اليوم.',
+-        'معظم صعوبة MCV4U تراكمية. قواعد الاشتقاق تعتمد على جبر سريع ودقيق من الصف 11 ومن MHF4U، وهندسة المتجهات تعتمد على رسم واضح ورموز دقيقة. تعطي مقررات أونتاريو عادةً نحو 70% لأعمال الفصل ونحو 30% للتقييم النهائي، لذلك يهم الفهم المنتظم وحدة بعد وحدة أكثر من المراجعة في اللحظة الأخيرة. يختلف ترتيب الوحدات وشكل التقييم النهائي من مدرسة لأخرى، لذلك نعمل دائماً وفق خطة معلم الطالب.',
++        'معظم صعوبة MCV4U تراكمية. قواعد الاشتقاق تعتمد على جبر سريع ودقيق من الصف 11 ومن MHF4U، وهندسة المتجهات تعتمد على رسم واضح ورموز دقيقة. ابتداءً من 2026–27، تتوزع درجات الصفين 11 و12 في أونتاريو على 65% لأعمال الفصل و25% للتقييم النهائي و10% للحضور والمشاركة، لذلك يهم الفهم المنتظم وحدة بعد وحدة أكثر من المراجعة في اللحظة الأخيرة. يختلف ترتيب الوحدات وشكل التقييم النهائي من مدرسة لأخرى، لذلك نعمل دائماً وفق خطة معلم الطالب.',
+       ],
+     },
+     curriculumContext: {
+diff --git a/src/content/pages/seo-gap-pages.ts b/src/content/pages/seo-gap-pages.ts
+index 535b27d..eba27dd 100644
+--- a/src/content/pages/seo-gap-pages.ts
++++ b/src/content/pages/seo-gap-pages.ts
+@@ -252,7 +252,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+       title: 'Unlocking Differential Calculus and Three-Dimensional Vector Geometry',
+       paragraphs: [
+         'MCV4U asks students to do two hard things in one course: calculus and three-dimensional vectors. Many students who did well in MHF4U still lose marks on optimization word problems, notation and vector geometry. Our one-to-one tutors work from your teacher’s course outline, repair the algebra gaps behind lost marks, and practise the kinds of questions your tests use. Book a free 60-minute trial lesson to see where your child is today.',
+-        'Most of the difficulty in MCV4U is cumulative. Derivative rules rely on fast, error-free algebra from Grade 11 and MHF4U, and vector geometry relies on clean diagrams and careful notation. Ontario courses typically weigh about 70% on work during the term and about 30% on a final evaluation, so steady unit-by-unit understanding matters more than last-minute review. The exact order of units and the format of the final evaluation vary by school, so we always work from your teacher’s course outline.',
++        'Most of the difficulty in MCV4U is cumulative. Derivative rules rely on fast, error-free algebra from Grade 11 and MHF4U, and vector geometry relies on clean diagrams and careful notation. From 2026–27, Ontario Grade 11 and 12 marks are 65% classroom work, 25% final evaluation and 10% attendance and participation, so steady unit-by-unit understanding matters more than last-minute review. The exact order of units and the format of the final evaluation vary by school, so we always work from your teacher’s course outline.',
+       ],
+     },
+     curriculumContext: {
+@@ -673,7 +673,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+       paragraphs: [
+         'Ontario Grade 11 Chemistry (SCH3U) and Grade 12 Chemistry (SCH4U) are among the most demanding secondary science courses. As vital prerequisites for health sciences, pre-medicine, nursing, life sciences, and chemical engineering programs, success in these courses requires balancing intricate qualitative theory with rigorous mathematical calculations.',
+         'At Success Path Mentors, our dedicated chemistry tutors help students visualize molecular interactions, balance complex redox reactions, and master dimensional analysis for stoichiometry. We help students prepare for lab evaluations, unit tests, and final exams.',
+-        'Chemistry marks come from three skills working together: knowing the concepts, doing multi-step calculations accurately, and communicating clearly in lab reports and written answers. Ontario courses typically weigh about 70% on work during the term and about 30% on a final evaluation, and the format of that final evaluation varies by school. Our tutors work from your teacher’s unit outline so lessons match the labs, tests, and deadlines you actually have.',
++        'Chemistry marks come from three skills working together: knowing the concepts, doing multi-step calculations accurately, and communicating clearly in lab reports and written answers. From 2026–27, Ontario Grade 11 and 12 marks are 65% classroom work, 25% final evaluation and 10% attendance and participation, and the format of that final evaluation varies by school. Our tutors work from your teacher’s unit outline so lessons match the labs, tests, and deadlines you actually have.',
+       ],
+     },
+     curriculumContext: {
+@@ -765,7 +765,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+       paragraphs: [
+         'Ontario Grade 11 Physics (SPH3U) and Grade 12 Physics (SPH4U) are central prerequisites for competitive engineering, computer science, physical science, and architecture degrees. The primary challenge in physics is not memorizing formulas, but analyzing physical situations and translating them into accurate mathematical equations.',
+         'At Success Path Mentors, our senior physics tutors emphasize conceptual understanding, free-body diagram accuracy, and vector analysis. We guide students step-by-step through multi-step mechanics and electromagnetism problems, building real problem-solving confidence.',
+-        'Physics marks reward a clear method: a labelled diagram, the given and required quantities, the right equation, careful algebra, and a final answer with units and sensible significant digits. Ontario courses typically weigh about 70% on work during the term and about 30% on a final evaluation, and the format of that evaluation varies by school. We follow your teacher’s unit outline so that practice problems match what is being tested.',
++        'Physics marks reward a clear method: a labelled diagram, the given and required quantities, the right equation, careful algebra, and a final answer with units and sensible significant digits. From 2026–27, Ontario Grade 11 and 12 marks are 65% classroom work, 25% final evaluation and 10% attendance and participation, and the format of that evaluation varies by school. We follow your teacher’s unit outline so that practice problems match what is being tested.',
+       ],
+     },
+     curriculumContext: {
+@@ -917,7 +917,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+       eyebrow: 'Structured Review Strategies',
+       title: 'Turning Final Exam Anxiety Into Peak Academic Performance',
+       paragraphs: [
+-        'Midterms and final exams in Ontario high schools often account for 20% to 30% of a student’s overall course grade. Under this pressure, passive review techniques like re-reading textbooks or skimming notes prove ineffective.',
++        'From 2026–27, final evaluations count for 20% of the course mark in Ontario Grades 9 and 10, and 25% in Grades 11 and 12. Under this pressure, passive review techniques like re-reading textbooks or skimming notes prove ineffective.',
+         'Success Path Mentors provides a rigorous, active exam preparation program. We break down entire semester curricula into prioritized study roadmaps, conduct timed mock exams under test conditions, and refine test-taking strategies so students maximize every available mark.',
+       ],
+     },
