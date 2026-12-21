@@ -1,0 +1,56 @@
+Benchmark and targets,,
+"Baseline = Google Ads, campaign SPM_ON_Search_Clicks_Learning_Oct2026, before the 9 Dec 2026 changes.",,
+Metric,Value,Source / note
+Period start,2026-11-09,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Period end,2026-12-08,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Days in period,30,
+Spend (CA$),356.39,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Clicks,239.0,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Impressions,24802.0,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Google Ads conversions,7.0,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+CTR,0.009636319652,
+Avg CPC (CA$),1.491171548,
+CPL (CA$),50.91285714,Cost per Google Ads conversion
+Average daily spend (CA$),11.87966667,
+Search impression share,Under 10%,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Impression share lost to budget,0.23,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Impression share lost to rank,0.74,"Source: Google Ads, campaign report, 9 Nov to 8 Dec 2026, pulled 9 Dec 2026"
+Spend on clearly irrelevant search terms (CA$),88.0,"Source: Google Ads search terms report, 9 Nov to 8 Dec 2026 (approximate, sum of irrelevant terms)"
+"Spend on hidden ""other"" search terms (CA$)",159.58,"Source: Google Ads search terms report, 9 Nov to 8 Dec 2026"
+Main English ad strength,Poor (3 headlines),"Source: Google Ads, Ads tab, 9 Dec 2026, before rewrite"
+Real leads / lead quality,Not recorded,Lead quality was not tracked before 9 Dec; starts in Daily Tracker
+Targets and settings,,
+Setting,Value,Source / note
+Target CPL (CA$),35.0,Source: recommendation in the 9 Dec 2026 Google Ads & SEO report; change if the business sets another target
+Target CTR,0.04,Source: recommendation in the 9 Dec 2026 report
+Tracker start date,2026-12-09,"Day 1 of tracking, the day the changes were made"
+Daily budget (CA$),15.0,"Source: Google Ads, campaign settings, read 9 Dec 2026 (CA$15.00/day, unchanged)"
+Organic baseline,,Update every Monday under Action #85; log the trend in Weekly Review
+Metric,Value,Source / note
+Window,Last 28 days: 11 Nov – 8 Dec 2026,"GSC Performance, Web search. GSC has no province filter: Canada is the closest to Ontario"
+"Clicks, all countries (28 days)",5.0,GSC Performance
+"Impressions, all countries (28 days)",196.0,GSC Performance
+"CTR, all countries (28 days)",0.026,GSC Performance
+"Average position, all countries (28 days)",50.0,GSC Performance
+"Clicks, Canada (28 days)",2.0,"GSC Performance, country = Canada"
+"Impressions, Canada (28 days)",49.0,"GSC Performance, country = Canada"
+"CTR, Canada (28 days)",0.041,"GSC Performance, country = Canada"
+"Average position, Canada (28 days)",48.8,"GSC Performance, country = Canada"
+"Brand query success path mentors, Canada (28 days)","1 click, 5 impressions, position 1.0","All other Canadian queries rank 57–100 (MHF4U, MDM4U, MTH1W, MPM2D, SCH3U)"
+Canadian non-brand queries in top 30 (28 days),0.0,Target: first Ontario non-brand query in top 30
+"Striking-distance queries, position 8–30 (90 days, all countries)",62.0,"Top: homework help (109 impressions, pos 11.1); homework help online (27, pos 22.4)"
+Ontario queries in striking distance (90 days),3.0,"online tutoring hamilton on (25 impr, pos 11.4); online tutoring milton ontario (16, 11.4); science tutor milton on (4, 11.2)"
+Pages with 20+ impressions and CTR under 1% (90 days),34+,Many are US city pages now 301-merged; main fixable group = subject topic pages (see Action #89)
+Indexed pages,757.0,GSC Page indexing (Pages report)
+Not indexed pages,939.0,"8 reasons, listed below"
+Crawled - currently not indexed,84.0,GSC Page indexing
+Discovered - currently not indexed,126.0,GSC Page indexing
+Duplicate without user-selected canonical,1.0,GSC Page indexing
+Alternate page with proper canonical tag,254.0,Normal for EN/AR/locale alternates; no action
+Not found (404),276.0,Validation started; 301s from #18
+Page with redirect,175.0,Expected (redirects + merged city pages); will grow after the 10 Dec city merge
+Excluded by noindex / Blocked by robots.txt,19 / 4,GSC Page indexing
+Ontario hub /en/locations/canada/ontario,Indexed (URL is on Google),"URL Inspection 10 Dec. 90 days: 23 impressions, pos 12.5, 0 clicks"
+Request indexing (Google),Quota exceeded 10 Dec,"Retry 11 Dec 10:20 (scheduled), Action #66"
+"Core Web Vitals, mobile (field data)",Not enough usage data,"GSC Core Web Vitals, last 90 days. Lab: PageSpeed /en 98, LCP 1.5 s (Action #51)"
+"Core Web Vitals, desktop (field data)",Not enough usage data,"GSC Core Web Vitals, last 90 days"

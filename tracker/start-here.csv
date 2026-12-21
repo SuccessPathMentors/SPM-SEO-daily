@@ -1,0 +1,24 @@
+Success Path Mentors: Google Ads & SEO Tracker,
+Ontario search campaign (SPM_ON_Search_Clicks_Learning_Oct2026). Tracking starts 9 Dec 2026; benchmark is the 30 days before (9 Nov to 8 Dec 2026).,
+Purpose,"One place to see what we asked for, what was changed, what it cost, how many leads came in and whether they were good, so each week we can judge results against business needs, not only Google Ads numbers."
+Daily routine (morning),"1) Claude adds yesterday's Google Ads spend, clicks, impressions and conversions to Daily Tracker (blue cells).  2) The team fills the yellow cells: real leads, Hot/Warm/Cold/Spam, trials booked, enrolled, notes.  3) Any change made that day goes into Change Log, and any decision into Decision Log."
+Weekly review,"Every 7 days compare Weekly Review against the benchmark row, then update Actions and Gaps & Risks."
+Judge on 7-day numbers,"With about 7 conversions a month, one day's CPL swings a lot. Decisions use the 7-day CPL and the Weekly Review, not a single day."
+Colour legend,"Blue text = typed from Google Ads.  Yellow fill = team fills in.  Black text = formula, do not type over.  Green text = pulled from another tab."
+Rule for every new prompt,"Before starting any task, check the Actions tab: skip rows marked Done (green); if the task is already listed, update that row instead of adding a new one; add a new row only for work that is not listed yet. Do the same check in the Change Log and Decision Log."
+Tabs,
+Benchmark,Baseline numbers before changes (last 30 days to 8 Dec) and the targets.
+Daily Tracker,"One row per day: prompt, changes, next step, spend, clicks, conversions, CPL vs yesterday, 7-day CPL vs benchmark, real leads and lead quality."
+Weekly Review,Week-by-week totals compared with the benchmark week.
+Change Log,"Every change made to Google Ads, the website, SEO or tracking, with the request that led to it and how to verify it."
+Decision Log,"Decisions taken, the options considered, who decided and when to review."
+Actions,"Open recommendations and next steps with owner, priority and status."
+Gaps & Risks,"Where we may look fine technically but still fall short for the business, and what to do about it."
+Snapshot,
+Benchmark CPL (CA$),50.91285714
+Target CPL (CA$),35
+Latest 7-day CPL (CA$),
+Spend since 9 Dec (CA$),177.97
+Google Ads conversions since 9 Dec,0
+Real leads since 9 Dec (team count),0
+Open actions,43

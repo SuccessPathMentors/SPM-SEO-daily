@@ -1,0 +1,22 @@
+SPM SEO Work Pack: cross-check of the consultant's files
+successpathmentors.net · prepared 9 Dec 2026 · feeds the 'SPM Google Ads & SEO Tracker' Google Sheet
+What this is
+"The consultant sent 3 files: a sample weekly backlink report (for another client), an SEO analysis of our site built on a third-party SEO tool, and a 5-phase SEO work process. This pack does the same work (keyword research, website audit, competitor view, on-page recommendations, off-page plan and a weekly link report) using our own Search Console and Keyword Planner data, and checks each item against what is already in our report and tracker so nothing is done twice."
+Tabs
+"Cross-check: every consultant item, whether we already have it, verdict and next step"
+Live Data: Search Console numbers compared with the consultant's tool numbers
+"Keyword Research: Ontario search volumes from Google Keyword Planner, our current Google position and the page that should rank"
+Site Audit: technical and on-page findings from Search Console and a crawl of 15 key pages
+"On-page Recs: title, meta description and H1 for each priority page (apply to the Arabic page too)"
+Competitors: who ranks for our Ontario terms and where we can win
+"Off-page Plan: quality link targets that replace the mass-submission list, and what not to do"
+"Weekly Link Report: same layout as the consultant's sample, with extra columns that show whether a link has any value"
+Top 5 findings
+"1. Google sees only 2 external links to the site (gulfleads.ae and wuzzuf.net). The tool's '534 backlinks, DR 0' are almost certainly low-quality links Google ignores. More directory, bookmarking, classified and PDF submissions of the kind in the sample report will not move rankings."
+"2. Organic search is not zero: 48 clicks and 3,440 impressions in 3 months, average position 13.5. Canada 1,047 impressions, US 1,375. Many pages sit on page 2, so on-page work can move them to page 1."
+"3. 276 URLs return 404 in Search Console. Most were Arabic slugs used under /en/ or with no language; those now redirect. Six patterns still return 404 (/home, /en/home, /ar/curriculum/ontario, /ar/subjects/french, /about-tutor, /en/feed/)."
+"4. Ontario course codes have real search volume and low competition: MHF4U 2,900 a month, MCV4U 2,400, Advanced Functions 1,900, MDM4U 1,300, MTH1W 720, EQAO practice 590. These pages are the fastest SEO win."
+"5. The sitemap lists 888 URLs, including 173 /de/ (Germany) entries. Germany is a launched market: keep /de live and in the sitemap. SEO priority is English and Arabic (Abdallah, 9 Dec)."
+Colour legend
+"Yellow cells = to fill in by the team (status, dates, links). Everything else is data or a recommendation."
+"Added 9 Dec: Team & How To Use, Consultant Reports, Questions, Checklist and Schedule tabs. Every task row has Assigned to / Done by / Date done."
