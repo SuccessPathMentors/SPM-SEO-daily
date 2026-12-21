@@ -1,0 +1,79 @@
+From 000f748ac901a7b7e5ff10a0c15f1794792be43f Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 21 Dec 2026 20:05:39 +0000
+Subject: [PATCH] Work unit: breadcrumb schema, leave out middle crumbs without
+ a page (Search Console alert 19 Dec 2026)
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01VHCQE45eHoemkf1dJ3oPKv
+---
+ src/lib/seo/schemas.ts           | 10 +++++++++-
+ tests/breadcrumb-schema.test.mjs | 32 ++++++++++++++++++++++++++++++++
+ 2 files changed, 41 insertions(+), 1 deletion(-)
+ create mode 100644 tests/breadcrumb-schema.test.mjs
+
+diff --git a/src/lib/seo/schemas.ts b/src/lib/seo/schemas.ts
+index c585f7f..0669a40 100644
+--- a/src/lib/seo/schemas.ts
++++ b/src/lib/seo/schemas.ts
+@@ -7,10 +7,18 @@ import type {
+ export function buildBreadcrumbSchema(
+   items: BreadcrumbItem[]
+ ) {
++  // Google requires "item" on every crumb except the last one, so a crumb
++  // without its own page (label only) stays visible but is left out here.
++  const schemaItems = items.filter(
++    (item, index) =>
++      Boolean(item.href) ||
++      index === items.length - 1
++  );
++
+   return {
+     '@context': 'https://schema.org',
+     '@type': 'BreadcrumbList',
+-    itemListElement: items.map(
++    itemListElement: schemaItems.map(
+       (item, index) => ({
+         '@type': 'ListItem',
+         position: index + 1,
+diff --git a/tests/breadcrumb-schema.test.mjs b/tests/breadcrumb-schema.test.mjs
+new file mode 100644
+index 0000000..d207e3c
+--- /dev/null
++++ b/tests/breadcrumb-schema.test.mjs
+@@ -0,0 +1,32 @@
++import assert from 'node:assert/strict';
++import test from 'node:test';
++import { fileURLToPath } from 'node:url';
++import { createLoader } from './helpers/ts-loader.mjs';
++
++const root = fileURLToPath(new URL('../', import.meta.url));
++const load = createLoader(root);
++const { buildBreadcrumbSchema } = load('src/lib/seo/schemas.ts');
++
++test('BREADCRUMB SCHEMA: a middle crumb without a page is left out and positions stay in order', () => {
++  const list = buildBreadcrumbSchema([
++    { label: 'Home', href: '/en' },
++    { label: 'Curriculum Standards' },
++    { label: 'Ontario Curriculum' },
++  ]).itemListElement;
++
++  assert.deepEqual(list.map((entry) => entry.name), ['Home', 'Ontario Curriculum']);
++  assert.deepEqual(list.map((entry) => entry.position), [1, 2]);
++  assert.ok(list.slice(0, -1).every((entry) => entry.item));
++});
++
++test('BREADCRUMB SCHEMA: fully linked crumbs are unchanged', () => {
++  const list = buildBreadcrumbSchema([
++    { label: 'Home', href: '/en' },
++    { label: 'Subjects', href: '/en/subjects' },
++    { label: 'Math' },
++  ]).itemListElement;
++
++  assert.equal(list.length, 3);
++  assert.ok(list[1].item.endsWith('/en/subjects'));
++  assert.equal(list[2].item, undefined);
++});
+-- 
+2.43.0
+
