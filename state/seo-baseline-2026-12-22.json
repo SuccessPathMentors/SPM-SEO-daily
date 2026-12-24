@@ -1,0 +1,245 @@
+{
+ "note": "Built from website repo commit 3e17db9 source on 22 Dec 2026, not read from the live site. Arabic keys are internal build paths; canonical shows the public URL. Compare after each deploy (Action #52).",
+ "pages": {
+  "/en": {
+   "title": "One-to-One Online Tutoring Grades 1–12 | Success Path Mentors",
+   "desc": "1-on-1 online tutoring for Grades 1–12 in Canada and the US: Math, Science, English and French. Arabic- and English-speaking tutors. Free 60-minute trial.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en",
+    "ar-CA": "https://successpathmentors.net/ar",
+    "x-default": "https://successpathmentors.net/en"
+   },
+   "robots": "index, follow"
+  },
+  "/en/landing/ontario": {
+   "title": "One-to-One Online Tutoring Grades 1–12 | Success Path Mentors",
+   "desc": "1-on-1 online tutoring for Grades 1–12 in Canada and the US: Math, Science, English and French. Arabic- and English-speaking tutors. Free 60-minute trial.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en",
+    "ar-CA": "https://successpathmentors.net/ar",
+    "x-default": "https://successpathmentors.net/en"
+   },
+   "robots": "noindex, follow"
+  },
+  "/en/locations/canada/ontario": {
+   "title": "Ontario Online Tutoring, Grades 1–12 | Success Path Mentors",
+   "desc": "1-on-1 online tutoring for Ontario Grades 1–12, matched to the Ontario curriculum: Math, English, Science, French. Arabic- and English-speaking tutors.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/locations/canada/ontario",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/locations/canada/ontario",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9/canada/ontario",
+    "x-default": "https://successpathmentors.net/en/locations/canada/ontario"
+   },
+   "robots": "index, follow"
+  },
+  "/en/subjects/math": {
+   "title": "Online Math Tutor in Ontario & Canada | Success Path Mentors",
+   "desc": "One-to-one online math tutoring for Grades 2–12, with Ontario course support from MTH1W to MCV4U. Book a free 60-minute trial lesson on WhatsApp.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/subjects/math",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/math",
+    "x-default": "https://successpathmentors.net/en/subjects/math"
+   },
+   "robots": "index, follow"
+  },
+  "/en/subjects/math/grade-9-math-mth1w": {
+   "title": "Grade 9 Math Tutor Ontario (MTH1W) | Success Path Mentors",
+   "desc": "Online 1-on-1 tutoring for Ontario Grade 9 math (MTH1W): algebra, linear relations, financial literacy and coding concepts. Free 60-minute trial lesson.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/subjects/math/grade-9-math-mth1w",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math/grade-9-math-mth1w",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-9-math-mth1w",
+    "x-default": "https://successpathmentors.net/en/subjects/math/grade-9-math-mth1w"
+   },
+   "robots": "index, follow"
+  },
+  "/en/subjects/math/grade-12-advanced-functions-mhf4u": {
+   "title": "MHF4U Tutor | Success Path Mentors",
+   "desc": "Master Ontario Grade 12 Advanced Functions (MHF4U) with personalized 1-on-1 tutoring. Polynomial, rational, trigonometric, and logarithmic functions mastery.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/subjects/math/grade-12-advanced-functions-mhf4u",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math/grade-12-advanced-functions-mhf4u",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-12-advanced-functions-mhf4u",
+    "x-default": "https://successpathmentors.net/en/subjects/math/grade-12-advanced-functions-mhf4u"
+   },
+   "robots": "index, follow"
+  },
+  "/en/services/homework-help": {
+   "title": "Online Homework Help for Grades 1–12 | Success Path Mentors",
+   "desc": "Live 1-on-1 homework help with a real tutor for Grades 1–12: Math, Science, English and French. Arabic- and English-speaking tutors. Book a free trial.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/services/homework-help",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/services/homework-help",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/homework-help",
+    "x-default": "https://successpathmentors.net/en/services/homework-help"
+   },
+   "robots": "index, follow"
+  },
+  "/en/blog/mhf4u-study-plan": {
+   "title": "MHF4U Study Plan: Grade 12 Advanced Functions Guide",
+   "desc": "A practical MHF4U study plan for Ontario students: the four strands, where marks are usually lost, a weekly routine and how to prepare for the final exam.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/blog/mhf4u-study-plan",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/blog/mhf4u-study-plan",
+    "ar-CA": "https://successpathmentors.net/ar/blog/mhf4u-study-plan",
+    "x-default": "https://successpathmentors.net/en/blog/mhf4u-study-plan"
+   },
+   "robots": "index, follow"
+  },
+  "/en/subjects/physics/kinematics": {
+   "title": "Kinematics Tutor Online, Physics Help | Success Path Mentors",
+   "desc": "One-to-one online Kinematics tutoring by grade: motion, velocity, acceleration and graphs. Ontario curriculum. Free 60-minute trial.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/subjects/physics/kinematics",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/physics/kinematics",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/physics/kinematics",
+    "x-default": "https://successpathmentors.net/en/subjects/physics/kinematics"
+   },
+   "robots": "index, follow"
+  },
+  "/en/subjects/chemistry/organic-chemistry": {
+   "title": "Organic Chemistry Tutor Online | Success Path Mentors",
+   "desc": "One-to-one online Organic Chemistry tutoring by grade: hydrocarbons, functional groups, naming and reactions. Free 60-minute trial.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/en/subjects/chemistry/organic-chemistry",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/chemistry/organic-chemistry",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/chemistry/organic-chemistry",
+    "x-default": "https://successpathmentors.net/en/subjects/chemistry/organic-chemistry"
+   },
+   "robots": "index, follow"
+  },
+  "/ar": {
+   "title": "Success Path Mentors | دروس فردية عبر الإنترنت للصفوف 1–12",
+   "desc": "دروس فردية أونلاين للصفوف 1–12 في كندا وأمريكا: الرياضيات والعلوم والإنجليزية والفرنسية، مع مدرسين يتحدثون العربية والإنجليزية. حصة تجريبية مجانية لمدة 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en",
+    "ar-CA": "https://successpathmentors.net/ar",
+    "x-default": "https://successpathmentors.net/en"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/landing/ontario": {
+   "title": "Success Path Mentors | دروس فردية عبر الإنترنت للصفوف 1–12",
+   "desc": "دروس فردية أونلاين للصفوف 1–12 في كندا وأمريكا: الرياضيات والعلوم والإنجليزية والفرنسية، مع مدرسين يتحدثون العربية والإنجليزية. حصة تجريبية مجانية لمدة 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en",
+    "ar-CA": "https://successpathmentors.net/ar",
+    "x-default": "https://successpathmentors.net/en"
+   },
+   "robots": "noindex, follow"
+  },
+  "/ar/locations/canada/ontario": {
+   "title": "دروس خصوصية أونلاين في أونتاريو للصفوف 1–12",
+   "desc": "دروس فردية أونلاين لطلاب أونتاريو للصفوف 1–12: الرياضيات والإنجليزية والعلوم والفرنسية مع مدرسين يتحدثون العربية والإنجليزية. حصة تجريبية مجانية.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9/canada/ontario",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/locations/canada/ontario",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9/canada/ontario",
+    "x-default": "https://successpathmentors.net/en/locations/canada/ontario"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/subjects/math": {
+   "title": "دروس رياضيات أونلاين في أونتاريو | Success Path Mentors",
+   "desc": "دروس رياضيات فردية أونلاين للصفوف 2–12 مع دعم مقررات أونتاريو من MTH1W إلى MCV4U. احجز درساً تجريبياً مجانياً مدته 60 دقيقة عبر واتساب.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/subjects/math",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/math",
+    "x-default": "https://successpathmentors.net/en/subjects/math"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/subjects/math/grade-9-math-mth1w": {
+   "title": "مدرس رياضيات الصف 9 أونتاريو (MTH1W) | Success Path Mentors",
+   "desc": "دروس فردية أونلاين في رياضيات الصف التاسع MTH1W في أونتاريو: الأعداد والجبر والبيانات والهندسة والثقافة المالية. حصة تجريبية مجانية 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-9-math-mth1w",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math/grade-9-math-mth1w",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-9-math-mth1w",
+    "x-default": "https://successpathmentors.net/en/subjects/math/grade-9-math-mth1w"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/subjects/math/grade-12-advanced-functions-mhf4u": {
+   "title": "مدرس MHF4U الدوال المتقدمة للصف 12 | Success Path Mentors",
+   "desc": "دروس فردية أونلاين في مقرر الدوال المتقدمة MHF4U للصف الثاني عشر في أونتاريو: كثيرات الحدود والدوال النسبية والمثلثية واللوغاريتمية. حصة تجريبية مجانية 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-12-advanced-functions-mhf4u",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/math/grade-12-advanced-functions-mhf4u",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9/math/grade-12-advanced-functions-mhf4u",
+    "x-default": "https://successpathmentors.net/en/subjects/math/grade-12-advanced-functions-mhf4u"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/services/homework-help": {
+   "title": "مساعدة في الواجبات المدرسية أونلاين للصفوف 1–12",
+   "desc": "مساعدة فردية مباشرة في الواجبات مع مدرس حقيقي للصفوف 1–12: الرياضيات والعلوم والإنجليزية والفرنسية، مع مدرسين يتحدثون العربية والإنجليزية. احجز حصة تجريبية مجانية.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/homework-help",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/services/homework-help",
+    "ar-CA": "https://successpathmentors.net/ar/%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/homework-help",
+    "x-default": "https://successpathmentors.net/en/services/homework-help"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/blog/mhf4u-study-plan": {
+   "title": "خطة دراسة MHF4U: دليل الدوال المتقدمة للصف 12",
+   "desc": "خطة عملية لدراسة مقرر MHF4U في أونتاريو: المحاور الأربعة، وأين يخسر الطلاب الدرجات، وروتين أسبوعي بسيط، وطريقة الاستعداد للامتحان النهائي.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/blog/mhf4u-study-plan",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/blog/mhf4u-study-plan",
+    "ar-CA": "https://successpathmentors.net/ar/blog/mhf4u-study-plan",
+    "x-default": "https://successpathmentors.net/en/blog/mhf4u-study-plan"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/subjects/physics/kinematics": {
+   "title": "مدرس الحركة والكينماتيكا أونلاين | Success Path Mentors",
+   "desc": "دروس فردية أونلاين في الكينماتيكا حسب الصف: السرعة والتسارع والرسوم البيانية. منهج أونتاريو. حصة تجريبية مجانية 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/subjects/physics/kinematics",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/physics/kinematics",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/physics/kinematics",
+    "x-default": "https://successpathmentors.net/en/subjects/physics/kinematics"
+   },
+   "robots": "index, follow"
+  },
+  "/ar/subjects/chemistry/organic-chemistry": {
+   "title": "مدرس الكيمياء العضوية أونلاين | Success Path Mentors",
+   "desc": "دروس فردية أونلاين في الكيمياء العضوية حسب الصف: الهيدروكربونات والمجموعات الوظيفية والتسمية. حصة تجريبية مجانية 60 دقيقة.",
+   "h1": 1,
+   "canon": "https://successpathmentors.net/ar/subjects/chemistry/organic-chemistry",
+   "hl": {
+    "en-CA": "https://successpathmentors.net/en/subjects/chemistry/organic-chemistry",
+    "ar-CA": "https://successpathmentors.net/ar/subjects/chemistry/organic-chemistry",
+    "x-default": "https://successpathmentors.net/en/subjects/chemistry/organic-chemistry"
+   },
+   "robots": "index, follow"
+  }
+ }
+}
