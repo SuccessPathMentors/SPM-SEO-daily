@@ -2,13 +2,13 @@ SPM Progress Dashboard,,,
 "Updates itself from the Actions, Gaps & Risks, Decision Log and Change Log tabs. Do not type in column B or C.",,,
 OVERALL,Value,Progress,How it is counted
 Actions finished,0.5425531915,,Done ÷ all actions
-Progress incl. work in progress,0.6223404255,,Done + half of In progress ÷ all actions
+Progress incl. work in progress,0.6329787234,,Done + half of In progress ÷ all actions
 High-priority actions finished,0.641509434,,Done High ÷ all High
 ACTIONS BY STATUS,Count,,
 Total actions,94,,
 Done,51,,
-In progress,15,,
-Not started,28,,
+In progress,17,,
+Not started,26,,
 Blocked,0,,
 Monitoring,0,,
 High priority still open,19,,
@@ -22,8 +22,8 @@ Security,0.5,,
 OTHER TABS,Count,,
 Gaps & risks still open,22,,
 Decisions pending,0,,
-Changes logged,94,,
-Last change date,2026-12-15,,
+Changes logged,97,,
+Last change date,2026-12-21,,
 "Who did what (rows signed in Done by, all tabs)",,,
 Person,Items done,,
 Consultant A,0,,
