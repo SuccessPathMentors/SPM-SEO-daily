@@ -14,3 +14,19 @@
   - Drafts, not published: MTH1W guide EN + AR (#76), EQAO fact check (#75).
   - Found, not changed: `tests/en-ar-content-parity.test.mjs` has 1 old failure (expects the Arabic homepage heading from before 9 Dec). `tests/acquisition-routing.test.mjs` could not run here (it needs a different build output, `dist/server`). `/ar/about-tutor` sends Arabic visitors to the English homepage.
   - Google Ads: not touched.
+
+- 2026-12-24 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (all of Actions, Change Log, Decision Log, Daily Tracker, Questions), Gmail (no new Google, Bing or Apple alerts found in the last 4 days), website repo (no commits since 23 Dec).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows from 21 to 24 Dec are now in one list: `state/pending-tracker-updates.md`.
+  - Repo: merged the 21, 22 and 23 Dec run branches here (they were never merged to main, so each run started without the last one's work). `state/actions.md` re-synced from the tracker (94 actions).
+  - Found in the website code: WhatsApp, phone and form events are sent only after a visitor clicks Accept on the cookie banner (`src/lib/analytics/client.ts`). Google Ads therefore misses leads from everyone else. The rule dates from September, before the last recorded conversion (8 Dec), so it does not by itself explain 0 conversions since then. Not changed: needs approval.
+  - Draft, not published: MHF4U vs MCV4U guide EN + AR (#77), `drafts/77-mhf4u-vs-mcv4u-guide.md`.
+  - The old 70/30 marking patch still applies to the website's current main. For Grades 9 and 10 the new 20% / 15% shares are quoted from ontario.ca in search; 65/25/10 for Grades 11 and 12 is seen on a school board page only.
+  - Google Ads: not opened. Tracker figures: 9 to 23 Dec CA$298.15, 0 conversions; 22 Dec was CA$51.54 in one day.
+  - Approval list:
+    1. Send lead clicks to Google without cookies when a visitor has not accepted? A) Yes, for visitors who have not chosen; B) Yes, also for visitors who declined; C) No, keep as is. A is suggested; check the privacy policy wording first.
+    2. Publish the 3 guides (EQAO, MTH1W, MHF4U vs MCV4U) after the fact checks, and under whose name? Yes / Yes with edits / No
+    3. Replace the old 70/30 marking text after checking ontario.ca? Yes / No
+    4. Merge this branch into main, so the next run starts from it? Yes / No
+    5. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
+    6. Google Ads: add negatives "engvid", "learner com", "janis esl"? Yes / No (one by one)

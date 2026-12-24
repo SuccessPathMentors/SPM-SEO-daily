@@ -1,4 +1,4 @@
-# Decisions (snapshot, 21 Dec 2026)
+# Decisions (snapshot, checked 24 Dec 2026)
 
 ## 2026-12-09: Hold the daily budget until all fixes are done
 - Options: Raise budget now; hold
