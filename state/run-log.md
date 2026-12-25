@@ -30,3 +30,19 @@
     4. Merge this branch into main, so the next run starts from it? Yes / No
     5. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
     6. Google Ads: add negatives "engvid", "learner com", "janis esl"? Yes / No (one by one)
+
+- 2026-12-25 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (last edited 24 Dec; Actions, Change Log, Decision Log, Daily Tracker, Questions), Gmail, website repo (no commits since 23 Dec). Tracker copies in `tracker/` refreshed; `state/actions.md` matches (94 actions).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows from 21 to 25 Dec are in `state/pending-tracker-updates.md`.
+  - Repo: merged the 24 Dec run branch here (it holds all earlier runs). `main` still has none of them.
+  - Website security: Hostinger alerts of 20 to 23 Dec confirmed. Update tested and saved as a patch, NOT live. See `reports/website-security-update-2026-12-25.md`.
+  - Gmail: Google Ads consultation invitation for Thu 7 Jan 2027, 11:00 to 11:45 EST. A test student's trial got a teacher on 21 Dec, which suggests sign-up works at least partly; #87 still needs a full test.
+  - Google Ads: not opened. Tracker figures: 9 to 23 Dec CA$298.15, 0 conversions.
+  - Approval list:
+    1. Put the website security update live? A) Yes, Claude pushes it and someone checks the site; B) The developer does it; C) Wait. A or B this week is suggested.
+    2. Send lead clicks to Google without cookies when a visitor has not accepted? A) Yes, for visitors who have not chosen; B) Yes, also for visitors who declined; C) No. A is suggested; check the privacy policy wording first.
+    3. Publish the 3 guides (EQAO, MTH1W, MHF4U vs MCV4U) after the fact checks, and under whose name? Yes / Yes with edits / No
+    4. Replace the old 70/30 marking text after checking ontario.ca? Yes / No
+    5. Merge this branch into main, so the next run starts from it? Yes / No
+    6. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
+    7. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies"? Yes / No
