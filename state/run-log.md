@@ -46,3 +46,22 @@
     5. Merge this branch into main, so the next run starts from it? Yes / No
     6. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
     7. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies"? Yes / No
+
+- 2026-12-26 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (last edited 25 Dec; Actions, Change Log, Decision Log, Daily Tracker, Questions), Gmail, website repo (no commits since 23 Dec). Tracker copies refreshed (3 tabs changed; Actions still 94).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`.
+  - Found: Hostinger emails say the business email plan for successpathmentors.net expired on 4 Dec and its mailboxes are offline; reminders on 9, 14 and 19 Dec, no renewal email found. Not confirmed in Hostinger. contact@ is on the footer and contact page. Earlier runs missed this. Alert sent.
+  - Also: prova1.net expires 29 Dec (payment failed 2 Dec); not used in the website code. Bing Places again asks to verify the listing (#42).
+  - Done: search intent check for 3 terms (#55), `reports/search-intent-check-2026-12-26.md`. MHF4U text fix prepared as a patch, not live.
+  - Google Ads: not opened. Tracker figures: 24 Dec CA$12.96, 2 conversions, the first since 8 Dec. Total since 9 Dec CA$311.11, 2 conversions.
+  - Repo: this branch holds all earlier daily runs. `main` still has none of them.
+  - Approval list:
+    1. Business email: A) Renew it (Abdallah, in Hostinger); B) Stop using it and remove contact@ and europe@ from the site; C) Already renewed. A is suggested.
+    2. Put the website security update live? A) Yes, Claude pushes it and someone checks the site; B) The developer does it; C) Wait. A or B is suggested.
+    3. Put the MHF4U text fix live (EN + AR)? Yes / Yes with edits / No
+    4. Replace the old 70/30 marking text after checking ontario.ca? Yes / No
+    5. Send lead clicks to Google without cookies when a visitor has not accepted? A) Yes, for visitors who have not chosen; B) Yes, also for visitors who declined; C) No. A is suggested; check the privacy policy wording first.
+    6. Publish the 3 guides (EQAO, MTH1W, MHF4U vs MCV4U) after the fact checks, and under whose name? Yes / Yes with edits / No
+    7. Merge this branch into main, so the next run starts from it? Yes / No
+    8. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
+    9. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver"? Yes / No

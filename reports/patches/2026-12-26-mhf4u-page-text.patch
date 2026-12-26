@@ -1,0 +1,55 @@
+diff --git a/src/content/pages/seo-gap-pages-ar.ts b/src/content/pages/seo-gap-pages-ar.ts
+index 44d68ec..92a2f01 100644
+--- a/src/content/pages/seo-gap-pages-ar.ts
++++ b/src/content/pages/seo-gap-pages-ar.ts
+@@ -53,7 +53,7 @@ export const seoGapPagesAr: Record<string, SeoGapPageContent> = {
+       eyebrow: 'التحضير للجامعة',
+       title: 'الأساس الذي تقوم عليه الهندسة والعلوم والتجارة في الجامعة',
+       paragraphs: [
+-        'مقرر الدوال المتقدمة MHF4U من أكثر المقررات التي تنظر إليها الجامعات في أونتاريو عند القبول. فهو متطلب سابق لمقرر التفاضل والمتجهات MCV4U ولكثير من برامج العلوم والتجارة، لذلك يهم الحفاظ على معدل مرتفع فيه.',
++        'مقرر الدوال المتقدمة MHF4U من أكثر المقررات التي تنظر إليها الجامعات في أونتاريو عند القبول. يُدرس قبل مقرر التفاضل والمتجهات MCV4U أو معه في الوقت نفسه، وتطلبه كثير من برامج العلوم والتجارة، لذلك يهم الحفاظ على معدل مرتفع فيه.',
+         'يقدّم Success Path Mentors دروساً فردية مطابقة للمنهج ومخصصة لطلاب MHF4U. نحوّل الخطوات الجبرية المجردة إلى أفكار مفهومة، ونجهّز الطالب لاختبارات الوحدات وأسئلة التفكير والامتحانات النصفية.',
+       ],
+     },
+@@ -92,7 +92,7 @@ export const seoGapPagesAr: Record<string, SeoGapPageContent> = {
+     },
+     faqs: [
+       { question: 'متى يبدأ الطالب دروس MHF4U؟', answer: 'الأفضل البدء مبكراً في الفصل الدراسي أو في الصيف قبل الصف 12، حتى لا تتراكم الفجوات قبل اختبارات الوحدتين الأولى والثانية.' },
+-      { question: 'هل MHF4U ضروري للهندسة والتجارة في الجامعة؟', answer: 'نعم. MHF4U متطلب سابق لمقرر MCV4U، ومطلوب مباشرة للقبول في برامج الهندسة وعلوم الحاسوب والرياضيات والتجارة في أونتاريو.' },
++      { question: 'هل MHF4U ضروري للهندسة والتجارة في الجامعة؟', answer: 'غالباً. يُدرس MHF4U قبل مقرر MCV4U أو معه في الوقت نفسه، وتطلبه كثير من برامج الهندسة وعلوم الحاسوب والرياضيات والتجارة في أونتاريو. تختلف الشروط، لذلك راجع شروط كل برنامج.' },
+       { question: 'هل يساعد المدرسون في الواجبات وتصحيح الاختبارات؟', answer: 'نعم. يراجع المدرس الاختبارات المصححة لاكتشاف الأخطاء المتكررة، ويساعد في أسئلة الواجب اليومي لتثبيت دروس الصف.' },
+       { question: 'كيف تجهّزون الطالب لأسئلة التفكير؟', answer: 'نعطي الطالب مسائل تطبيقية غير تقليدية تجمع أكثر من مفهوم، مثل إيجاد نقاط تقاطع دالة نسبية مع دالة مثلثية.' },
+     ],
+diff --git a/src/content/pages/seo-gap-pages.ts b/src/content/pages/seo-gap-pages.ts
+index 535b27d..325b37e 100644
+--- a/src/content/pages/seo-gap-pages.ts
++++ b/src/content/pages/seo-gap-pages.ts
+@@ -158,7 +158,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+     pathname: '/subjects/math/grade-12-advanced-functions-mhf4u',
+     seo: {
+       title: 'MHF4U Tutor | Grade 12 Advanced Functions | Success Path Mentors',
+-      description: 'Master Ontario Grade 12 Advanced Functions (MHF4U) with personalized 1-on-1 tutoring. Polynomial, rational, trigonometric, and logarithmic functions mastery.',
++      description: '1-on-1 online tutoring for Ontario Grade 12 Advanced Functions (MHF4U): polynomial, rational, trigonometric and logarithmic functions. Free 60-minute trial.',
+     },
+     hero: {
+       eyebrow: 'Ontario Secondary School Mathematics',
+@@ -176,8 +176,8 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+       eyebrow: 'University Preparation',
+       title: 'The Critical Foundation for University Engineering, Science, and Commerce',
+       paragraphs: [
+-        'Grade 12 Advanced Functions (MHF4U) is one of the most heavily scrutinized courses on Ontario university applications. As a mandatory prerequisite for Calculus and Vectors (MCV4U) and competitive STEM and business programs, maintaining a high average in MHF4U is essential.',
+-        'Success Path Mentors provides targeted, curriculum-aligned 1-on-1 tutoring designed specifically for MHF4U students. We break down abstract algebraic manipulations into intuitive conceptual frameworks, ensuring students excel on chapter tests, thinking tasks, and midterms.',
++        'Grade 12 Advanced Functions (MHF4U) is one of the most heavily scrutinized courses on Ontario university applications. It must be taken before, or at the same time as, Calculus and Vectors (MCV4U), and many STEM and business programs ask for it, so maintaining a high average in MHF4U is essential.',
++        'Success Path Mentors provides targeted, curriculum-aligned 1-on-1 tutoring designed specifically for MHF4U students. We break down abstract algebraic manipulations into intuitive conceptual frameworks, and prepare students for chapter tests, thinking tasks, and midterms.',
+       ],
+     },
+     curriculumContext: {
+@@ -215,7 +215,7 @@ export const seoGapPages: Record<string, SeoGapPageContent> = {
+     },
+     faqs: [
+       { question: 'When should a student begin MHF4U tutoring?', answer: 'Starting early in the semester (or during the summer before Grade 12) prevents gaps from accumulating before the critical Unit 1 and 2 polynomial and rational tests.' },
+-      { question: 'Is MHF4U necessary for university engineering and business?', answer: 'Yes. MHF4U is a strict prerequisite for MCV4U (Calculus and Vectors) and is directly required for admission into Ontario engineering, computer science, mathematics, and commerce programs.' },
++      { question: 'Is MHF4U necessary for university engineering and business?', answer: 'Usually. MHF4U must be taken before, or at the same time as, MCV4U (Calculus and Vectors). Many Ontario engineering, computer science, mathematics and commerce programs ask for it. Requirements differ, so check each program.' },
+       { question: 'Do your tutors help with school assignments and test corrections?', answer: 'Yes. Tutors review graded unit tests to identify recurring error patterns and assist with daily homework questions to reinforce classroom lessons.' },
+       { question: 'How do you prepare students for thinking questions on tests?', answer: 'We expose students to challenging, non-routine application problems that require synthesizing multiple concepts, such as finding intersections of rational and trigonometric functions.' },
+     ],
