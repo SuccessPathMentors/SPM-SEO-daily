@@ -1,21 +1,21 @@
-# Rows waiting to go into the Google Sheet (one list, updated 26 Dec 2026)
+# Rows waiting to go into the Google Sheet (one list, updated 27 Dec 2026)
 
-This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 26 Dec (last edited 25 Dec): none of these rows are in it yet. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
+This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 27 Dec (last edited 26 Dec): none of these rows are in it yet. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
 
 The Weekly Review rows for 14-20 Dec are separate, in `reports/weekly_2026-12-21_paste.md`.
 
-Daily Tracker rows 17-20 (21 to 24 Dec) were filled by another session; leave them.
-
-**Daily Tracker, row 21 (25 Dec), columns C-E**
-
-```
-Scheduled daily SEO run	No website or Google Ads changes. Website security update tested and ready as a patch.	Approve the security update; give the routine access to the Sheet, Search Console and the live site.
-```
+Daily Tracker rows 17-21 (21 to 25 Dec) were filled by another session; leave them.
 
 **Daily Tracker, row 22 (26 Dec), columns C-E**
 
 ```
 Scheduled daily SEO run	No website or Google Ads changes. Search intent check done (#55). Found that the business email plan expired on 4 Dec.	Renew the email plan if still expired; check the 2 conversions of 24 Dec; approve the MHF4U text fix and the security update.
+```
+
+**Daily Tracker, row 23 (27 Dec), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. Ontario school guide for Arabic-speaking families drafted (#79, Arabic first).	Renew prova1.net by 29 Dec if wanted; renew the business email; publish the EQAO guide before the Grade 9 tests start on 12 Jan.
 ```
 
 **Change Log, from the next free row (103)**
@@ -26,6 +26,7 @@ Scheduled daily SEO run	No website or Google Ads changes. Search intent check do
 2026-12-24	Scheduled daily run	Tracking / Content	No live change. Checked the tracking code: WhatsApp, phone and form events are sent only after a visitor accepts cookies. MHF4U vs MCV4U guide drafted (EN + AR).	0 conversions since 8 Dec; blog week 3	Clear decision on tracking; third guide ready	Claude	Waiting for approval	Abdallah decides on tracking; fact check the guide
 2026-12-25	Scheduled daily run	Website / Security	No live change. Tested an update of Next.js 16.2.6 to 16.5.3 and related packages: 495 pages identical, same test results, critical alerts 3 to 0.	Hostinger alerts 20 to 23 Dec: 9 critical, 112 high	Known critical flaws closed	Claude	Waiting for approval	Abdallah approves; then push, check the live site and /register
 2026-12-26	Scheduled daily run	SEO / Email	No live change. Search intent check for 3 terms (#55); MHF4U page text fix ready (EN + AR). Hostinger emails say the business email plan for successpathmentors.net expired on 4 Dec.	Action #55; inbox check	Correct MHF4U facts; contact@ works again	Claude	Waiting for approval	Abdallah checks the email plan in Hostinger; approve the text fix
+2026-12-27	Scheduled daily run	Content	No live change. Ontario school guide for Arabic-speaking families drafted (Arabic first, then English).	Action #79, blog week 4	Fourth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
 ```
 
 **Actions**
@@ -40,6 +41,7 @@ Scheduled daily SEO run	No website or Google Ads changes. Search intent check do
 | 75 | 78 | In progress | 23 Dec: 2026-27 dates found (Grades 3 and 6: 4 May to 8 Jun 2027; Grade 9: 12 Jan to 5 Feb and 8 to 30 Jun 2027). Left: open the source pages; author name (Q30). See drafts/75-eqao-fact-check.md. |
 | 76 | 79 | In progress | 23 Dec: draft EN + AR ready (drafts/76-mth1w-parent-guide.md). Needs OK, author name (Q30) and a fact check. |
 | 77 | 80 | In progress | 24 Dec: draft EN + AR ready (drafts/77-mhf4u-vs-mcv4u-guide.md). Needs OK, author name (Q30) and a fact check. |
+| 79 | 82 | In progress | 27 Dec: draft AR + EN ready (drafts/79-ontario-school-guide-arabic-families.md). Needs OK, author name (Q30) and a fact check. |
 | 89 | 92 | In progress | 23 Dec: 14 titles and metas correct in a local copy. Live check and indexing requests still to do. |
 | 94 | 97 | In progress | 23 Dec: WhatsApp button confirmed in a local copy (EN + AR). /register not tested. |
 | 95 (new) | 98 | In progress | Replace the outdated 70/30 marking text on MCV4U (EN + AR), Senior Chemistry and Senior Physics / On-page / Claude / High. Patch: reports/patches/2026-12-21-ontario-marking-rule.patch. Needs approval. |

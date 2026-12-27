@@ -65,3 +65,25 @@
     7. Merge this branch into main, so the next run starts from it? Yes / No
     8. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
     9. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver"? Yes / No
+
+- 2026-12-27 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (last edited 26 Dec; Actions, Change Log, Decision Log, Daily Tracker, Questions), Gmail, website repo (no commits since 23 Dec). Tracker copies refreshed (only Ads figures changed; Actions still 94).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`.
+  - Repo: continued from the 26 Dec run branch, which holds all earlier daily runs. `main` still has none of them.
+  - Draft, not published: Ontario school guide for Arabic-speaking families, AR + EN (#79), `drafts/79-ontario-school-guide-arabic-families.md`.
+  - Found: prova1.net expires 29 Dec (Hostinger reminder today). No renewal email found for the business email plan that expired 4 Dec. This planning repo is still public (the website repo is private); making it private was a next step in the 21 Dec Change Log.
+  - Timing: the Grade 9 EQAO winter window starts 12 Jan 2027, so the EQAO guide (#75) is worth publishing first.
+  - Google Ads: not opened. Tracker figures: 25 Dec CA$14.88, 0 conversions. Total since 9 Dec CA$325.99, 2 conversions (both 24 Dec; not yet confirmed as real leads).
+  - Approval list:
+    1. Business email: A) Renew it (Abdallah, in Hostinger); B) Stop using it and remove contact@ and europe@ from the site; C) Already renewed. A is suggested.
+    2. prova1.net, before 29 Dec: A) Renew; B) Let it expire. It is not used in the website code.
+    3. Put the website security update live? A) Yes, Claude pushes it and someone checks the site; B) The developer does it; C) Wait. A or B is suggested.
+    4. Publish the EQAO guide first, before 12 Jan, after the fact check, and under whose name? Yes / Yes with edits / No
+    5. Publish the other 3 guides (MTH1W, MHF4U vs MCV4U, Arabic-speaking families) after the fact checks? Yes / Yes with edits / No, one by one
+    6. Put the MHF4U text fix live (EN + AR)? Yes / Yes with edits / No
+    7. Replace the old 70/30 marking text after checking ontario.ca? Yes / No
+    8. Send lead clicks to Google without cookies when a visitor has not accepted? A) Yes, for visitors who have not chosen; B) Yes, also for visitors who declined; C) No. A is suggested; check the privacy policy wording first.
+    9. Merge this branch into main, so the next run starts from it? Yes / No
+    10. Make this repo private (Abdallah, in GitHub settings)? Yes / No
+    11. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
+    12. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver", "live2learn"? Yes / No
