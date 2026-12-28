@@ -12,3 +12,17 @@ The 15 Dec draft had 6 open points. These answers come from search results that 
 | 6 | When Grade 9 results are reported | Still open for 2026–27. | Not found |
 
 The EQAO guide is almost ready. Still needed: points 2, 3 and 6, an author name (Q30) and Abdallah's OK to publish.
+
+## Update, 28 Dec 2026: all 6 points answered
+
+Still from search extracts of the official pages; open each page once before publishing.
+
+| # | Answer | Source |
+|---|---|---|
+| 1 | Dates confirmed again: Grades 3 and 6, 4 May to 8 June 2027. Grade 9, 12 Jan to 5 Feb and 8 to 30 June 2027. | eqao.com/the-assessments/primary-division/ and /grade-9-math/ |
+| 2 | 20% from 2026-27, and it counts as the MTH1W written exam. The 10% to 30% range was for 2025-26; older EQAO pages still show it. | ontario.ca/page/growing-success-assessment-evaluation-and-reporting-ontario-schools-kindergarten-grade-12 |
+| 3 | Grades 3 and 6 results do not affect report card grades. | eqao.com/frequently-asked-questions/general/ |
+| 4 | Grade 3: individual results by the end of September 2027. Grade 6: fall of the next school year (older EQAO page). | eqao.com/the-assessments/primary-division/ |
+| 5 | Grade 9: online, two sessions of about 60 minutes each. | eqao.com/frequently-asked-questions/faq-grade-9-assessment-of-mathematics/ |
+| 6 | Grade 9: the report reaches the school about one day after completion (2025-26 guide). The page only says "shortly after". | eqaokb-g9.lswp.vretta.com/knowledge-base/reporting/ |
+

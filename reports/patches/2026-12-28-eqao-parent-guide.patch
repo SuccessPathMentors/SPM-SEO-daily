@@ -1,0 +1,433 @@
+diff --git a/src/app/[locale]/(marketing)/blog/eqao-parent-guide/page.tsx b/src/app/[locale]/(marketing)/blog/eqao-parent-guide/page.tsx
+new file mode 100644
+index 0000000..0299b46
+--- /dev/null
++++ b/src/app/[locale]/(marketing)/blog/eqao-parent-guide/page.tsx
+@@ -0,0 +1,86 @@
++import type { Metadata } from 'next';
++import { notFound } from 'next/navigation';
++
++import { SeoGapPageShell } from '@/components/internal/seo-gap-page-shell';
++import { routePath } from '@/config/routes';
++import { isSupportedLocale, siteConfig } from '@/config/site';
++import { getBlogGuide } from '@/content/pages/blog-guides';
++import { buildPageMetadata } from '@/lib/seo/metadata';
++
++interface GuidePageProps {
++  params: Promise<{ locale: string }>;
++}
++
++const SLUG = 'eqao-parent-guide';
++const PUBLISHED = '2026-12-28';
++
++function urls() {
++  const pathname = `/blog/${SLUG}`;
++  return {
++    pathname,
++    en: new URL(`/en${pathname}`, siteConfig.url).toString(),
++    ar: new URL(`/ar${pathname}`, siteConfig.url).toString(),
++  };
++}
++
++export async function generateMetadata({ params }: GuidePageProps): Promise<Metadata> {
++  const { locale } = await params;
++  if (!isSupportedLocale(locale) || (locale !== 'en' && locale !== 'ar')) return {};
++
++  const content = getBlogGuide(SLUG, locale);
++  const u = urls();
++  return buildPageMetadata({
++    locale,
++    seo: {
++      title: content.seo.title,
++      description: content.seo.description,
++      pathname: u.pathname,
++      languages: { 'en-CA': u.en, 'ar-CA': u.ar, 'x-default': u.en },
++    },
++  });
++}
++
++export default async function EqaoParentGuidePage({ params }: GuidePageProps) {
++  const { locale } = await params;
++  if (!isSupportedLocale(locale) || (locale !== 'en' && locale !== 'ar')) notFound();
++
++  const content = getBlogGuide(SLUG, locale);
++  const isArabic = locale === 'ar';
++  const u = urls();
++  const canonicalUrl = isArabic ? u.ar : u.en;
++
++  const breadcrumbs = [
++    { label: isArabic ? 'الرئيسية' : 'Home', href: routePath.home(locale) },
++    { label: isArabic ? 'المدونة' : 'Blog', href: `/${locale}/blog` },
++    { label: isArabic ? 'دليل تقييم EQAO' : 'EQAO Parent Guide' },
++  ];
++
++  const bookingHref = siteConfig.bookingUrl.trim() || routePath.contact(locale);
++
++  const schemas = [
++    {
++      '@context': 'https://schema.org',
++      '@type': 'Article',
++      '@id': `${canonicalUrl}#article`,
++      headline: content.hero.title,
++      description: content.seo.description,
++      inLanguage: isArabic ? 'ar' : 'en',
++      datePublished: PUBLISHED,
++      dateModified: PUBLISHED,
++      mainEntityOfPage: canonicalUrl,
++      author: { '@type': 'Organization', name: siteConfig.name, url: siteConfig.url },
++      publisher: { '@type': 'EducationalOrganization', name: siteConfig.name, url: siteConfig.url },
++      about: { '@type': 'Thing', name: 'EQAO provincial assessments, Grades 3, 6 and 9' },
++    },
++  ];
++
++  return (
++    <SeoGapPageShell
++      content={content}
++      breadcrumbs={breadcrumbs}
++      canonicalUrl={canonicalUrl}
++      bookingHref={bookingHref}
++      schemaData={schemas}
++    />
++  );
++}
+diff --git a/src/app/llms.txt/route.ts b/src/app/llms.txt/route.ts
+index 9dedf2b..6472f6a 100644
+--- a/src/app/llms.txt/route.ts
++++ b/src/app/llms.txt/route.ts
+@@ -47,7 +47,7 @@ export function GET() {
+ ## Services and guides
+ - [Homework Help](${SITE_URL}/en/services/homework-help): Live 1-on-1 homework help, Grades 1–12.
+ - [Exam Preparation](${SITE_URL}/en/services/exam-preparation): Test and exam preparation.
+-- [Blog](${SITE_URL}/en/blog): Study guides, starting with the [MHF4U study plan](${SITE_URL}/en/blog/mhf4u-study-plan).
++- [Blog](${SITE_URL}/en/blog): Study guides, including the [EQAO parent guide](${SITE_URL}/en/blog/eqao-parent-guide) and the [MHF4U study plan](${SITE_URL}/en/blog/mhf4u-study-plan).
+ 
+ ## Policies
+ - [Privacy Policy](${SITE_URL}/en/privacy): How we protect user data and student privacy.
+diff --git a/src/app/sitemap.ts b/src/app/sitemap.ts
+index dd8e062..633101d 100644
+--- a/src/app/sitemap.ts
++++ b/src/app/sitemap.ts
+@@ -70,6 +70,7 @@ const localizedPaths = [
+   '/subjects/math',
+   '/blog',
+   '/blog/mhf4u-study-plan',
++  '/blog/eqao-parent-guide',
+   ...publicMathPathways.map(
+     (pathway) =>
+       `/subjects/math/${pathway.slug}`
+diff --git a/src/content/pages/blog-guides.ts b/src/content/pages/blog-guides.ts
+index 28c857a..b4288a0 100644
+--- a/src/content/pages/blog-guides.ts
++++ b/src/content/pages/blog-guides.ts
+@@ -1,11 +1,11 @@
+ import type { SeoGapPageContent } from '@/content/pages/seo-gap-pages';
+ 
+ /**
+- * Blog guides (course-code study guides). First guide: MHF4U study plan (EN + AR).
++ * Blog guides: MHF4U study plan and EQAO parent guide (EN + AR).
+  * Rendered with the same shell as the course pages so the design stays consistent.
+  */
+ 
+-export const BLOG_GUIDE_SLUGS = ['mhf4u-study-plan'] as const;
++export const BLOG_GUIDE_SLUGS = ['eqao-parent-guide', 'mhf4u-study-plan'] as const;
+ export type BlogGuideSlug = (typeof BLOG_GUIDE_SLUGS)[number];
+ 
+ const mhf4uEn: SeoGapPageContent = {
+@@ -285,7 +285,249 @@ const mhf4uAr: SeoGapPageContent = {
+   ],
+ };
+ 
++/*
++ * EQAO parent guide. Dates and mark rules are for the 2026-27 school year; review every August.
++ * Sources: eqao.com/the-assessments (dates, format), eqao.com FAQ (report cards, results),
++ * ontario.ca "Growing success" (Grade 9 mark weight).
++ */
++const eqaoEn: SeoGapPageContent = {
++  slug: 'eqao-parent-guide',
++  category: 'curriculum',
++  pathname: '/blog/eqao-parent-guide',
++  seo: {
++    title: 'EQAO Grade 3, 6 and 9: Ontario Parent Guide 2026–27',
++    description:
++      '2026–27 EQAO dates for Grades 3, 6 and 9, what is tested, whether it counts for marks, when results arrive and how to help your child at home.',
++  },
++  hero: {
++    eyebrow: 'Parent guide • Ontario Grades 3, 6 and 9',
++    title: 'EQAO Grade 3, 6 and 9: A Parent’s Guide for Ontario',
++    description:
++      'EQAO (the Education Quality and Accountability Office) runs Ontario’s provincial assessments. This guide covers the 2026–27 dates, what is tested, whether it counts for marks, and how to help at home.',
++    primaryAction: 'Book a Free 60-Minute Trial',
++    secondaryAction: 'See What Is Tested',
++    highlights: [
++      { value: 'May 4 – June 8, 2027', label: 'Grade 3 and Grade 6' },
++      { value: 'Jan 12 – Feb 5, 2027', label: 'Grade 9 math, winter' },
++      { value: 'June 8 – 30, 2027', label: 'Grade 9 math, spring' },
++    ],
++  },
++  overview: {
++    eyebrow: 'Marks and report cards',
++    title: 'Does EQAO Count for Marks?',
++    paragraphs: [
++      'Grades 3 and 6: no. EQAO results do not affect report card grades. They show how your child is doing in reading, writing and mathematics at that point.',
++      'Grade 9: yes. From the 2026–27 school year, the assessment counts as the written exam for the Grade 9 math course (MTH1W) and is worth 20% of the final mark. In 2025–26 it was worth between 10% and 30%.',
++      'Each school picks its own days inside the EQAO dates above. Ask your child’s school for the exact days.',
++    ],
++  },
++  curriculumContext: {
++    gradeLevel: 'Grades 3, 6 and 9',
++    ministryFramework: 'EQAO provincial assessments, based on the Ontario Curriculum',
++    topics: [
++      {
++        unit: 'Grade 3, Primary Division',
++        title: 'Reading, Writing and Mathematics',
++        description:
++          'Looks at the reading, writing and math skills children are expected to have learned by the end of Grade 3.',
++      },
++      {
++        unit: 'Grade 6, Junior Division',
++        title: 'Reading, Writing and Mathematics',
++        description:
++          'Looks at the same three areas, based on what children are expected to have learned by the end of Grade 6.',
++      },
++      {
++        unit: 'Grade 9',
++        title: 'Mathematics (MTH1W)',
++        description:
++          'An online math assessment in two sessions of about 60 minutes each. Schools can run both on one day with a break, or on different days.',
++      },
++    ],
++  },
++  commonStruggles: {
++    eyebrow: 'Results',
++    title: 'When Will I See the Results?',
++    description: 'Results go to the school first. The school then shares the individual report with parents.',
++    points: [
++      {
++        title: 'Grade 3',
++        description: 'EQAO plans to report individual student results by the end of September 2027.',
++      },
++      {
++        title: 'Grade 6',
++        description: 'Individual reports usually come in the fall of the next school year. Ask your school for the timing.',
++      },
++      {
++        title: 'Grade 9',
++        description:
++          'The report is usually ready for the school shortly after both sessions are complete. Ask the math teacher when you will see it.',
++      },
++    ],
++  },
++  tutoringApproach: {
++    eyebrow: 'How to help at home',
++    title: 'Four Simple Habits Before EQAO',
++    description: 'A little practice on most days is easier for a child than long sessions just before the assessment.',
++    features: [
++      {
++        title: 'Read together and talk about it',
++        description: 'Read for a few minutes each day, then ask your child what happened and why.',
++      },
++      {
++        title: 'Write two or three sentences',
++        description: 'Ask for a short written answer about the reading, in full sentences.',
++      },
++      {
++        title: 'One word problem at a time',
++        description: 'Practise number facts and one word problem, and ask your child to explain the steps.',
++      },
++      {
++        title: 'Grade 9: start with the hardest topics',
++        description: 'Review the topics your child finds hardest first, well before the assessment dates.',
++      },
++    ],
++  },
++  growth: {
++    whatsappPageName: 'Blog: EQAO Parent Guide',
++    course: 'EQAO preparation',
++    primaryActionLabel: 'Book a Free 60-Minute Trial',
++  },
++  faqs: [
++    {
++      question: 'When is EQAO in 2027?',
++      answer:
++        'Grades 3 and 6: May 4 to June 8, 2027. Grade 9 math: January 12 to February 5, 2027, or June 8 to June 30, 2027. Each school chooses its days inside these dates.',
++    },
++    {
++      question: 'Does the Grade 9 EQAO math assessment count toward the final mark?',
++      answer:
++        'Yes. From 2026–27 it is worth 20% of the final mark in the Grade 9 math course (MTH1W).',
++    },
++    {
++      question: 'Do Grade 3 and Grade 6 EQAO results go on the report card?',
++      answer: 'No. EQAO results do not affect report card grades in Grades 3 and 6.',
++    },
++    {
++      question: 'Can a tutor help my child prepare for EQAO?',
++      answer:
++        'Yes. Success Path Mentors offers one-to-one online tutoring in English and Arabic that follows the Ontario curriculum, with a free 60-minute trial for every new student.',
++    },
++  ],
++  relatedLinks: [
++    {
++      title: 'Grade 9 Math (MTH1W) Tutoring',
++      description: 'One-to-one online support for the Grade 9 math course.',
++      href: '/subjects/math/grade-9-math-mth1w',
++      label: 'MTH1W Grade 9 Math',
++    },
++    {
++      title: 'Math Tutoring',
++      description: 'Online math support by grade.',
++      href: '/subjects/math',
++      label: 'Math Overview',
++    },
++    {
++      title: 'Tutoring in Ontario',
++      description: 'One-to-one online tutoring for Ontario students in Grades 1–12.',
++      href: '/locations/canada/ontario',
++      label: 'Ontario Tutoring',
++    },
++  ],
++};
++
++const eqaoAr: SeoGapPageContent = {
++  ...eqaoEn,
++  seo: {
++    title: 'دليل تقييم EQAO للصفوف 3 و6 و9 في أونتاريو 2026–2027',
++    description:
++      'مواعيد تقييم EQAO لعام 2026–2027 للصفوف 3 و6 و9، وماذا يشمل، وهل يُحتسب في العلامات، ومتى تظهر النتائج، وكيف تساعدون طفلكم في البيت.',
++  },
++  hero: {
++    eyebrow: 'دليل ولي الأمر • الصفوف 3 و6 و9 في أونتاريو',
++    title: 'تقييم EQAO للصفوف 3 و6 و9: دليل ولي الأمر في أونتاريو',
++    description:
++      'مكتب جودة التعليم والمساءلة (EQAO) هو الجهة التي تُجري التقييمات على مستوى مقاطعة أونتاريو. يوضح هذا الدليل مواعيد 2026–2027، وماذا يشمل التقييم، وهل يُحتسب في العلامات، وكيف تساعدون في البيت.',
++    primaryAction: 'احجزوا حصة تجريبية مجانية لمدة 60 دقيقة',
++    secondaryAction: 'ماذا يشمل التقييم',
++    highlights: [
++      { value: '4 مايو – 8 يونيو 2027', label: 'الصف الثالث والصف السادس' },
++      { value: '12 يناير – 5 فبراير 2027', label: 'رياضيات الصف التاسع، الشتاء' },
++      { value: '8 – 30 يونيو 2027', label: 'رياضيات الصف التاسع، الربيع' },
++    ],
++  },
++  overview: {
++    eyebrow: 'العلامات وبطاقة التقرير',
++    title: 'هل يُحتسب تقييم EQAO في العلامات؟',
++    paragraphs: [
++      'الصفان الثالث والسادس: لا. لا تؤثر نتائج EQAO في علامات بطاقة التقرير المدرسي، بل توضح مستوى طفلكم في القراءة والكتابة والرياضيات في ذلك الوقت.',
++      'الصف التاسع: نعم. ابتداءً من العام الدراسي 2026–2027، يُعدّ التقييم الامتحان الكتابي لمقرر رياضيات الصف التاسع (MTH1W) ويمثل 20% من العلامة النهائية. وكانت النسبة في 2025–2026 بين 10% و30%.',
++      'تختار كل مدرسة أيامها ضمن مواعيد EQAO المذكورة أعلاه. اسألوا مدرسة طفلكم عن الأيام المحددة.',
++    ],
++  },
++  curriculumContext: {
++    gradeLevel: 'الصفوف 3 و6 و9',
++    ministryFramework: 'تقييمات EQAO على مستوى المقاطعة، وفق منهج أونتاريو',
++    topics: [
++      {
++        unit: 'الصف الثالث (المرحلة الابتدائية الأولى)',
++        title: 'القراءة والكتابة والرياضيات',
++        description: 'يقيس مهارات القراءة والكتابة والرياضيات المتوقع أن يتعلمها الطفل مع نهاية الصف الثالث.',
++      },
++      {
++        unit: 'الصف السادس (المرحلة الابتدائية العليا)',
++        title: 'القراءة والكتابة والرياضيات',
++        description: 'يقيس المجالات الثلاثة نفسها وفق ما يُتوقع أن يتعلمه الطفل مع نهاية الصف السادس.',
++      },
++      {
++        unit: 'الصف التاسع',
++        title: 'الرياضيات (MTH1W)',
++        description:
++          'تقييم رياضيات أونلاين من جلستين، مدة كل منهما نحو 60 دقيقة. يمكن للمدرسة إجراء الجلستين في يوم واحد مع استراحة، أو في يومين مختلفين.',
++      },
++    ],
++  },
++  commonStruggles: {
++    eyebrow: 'النتائج',
++    title: 'متى تظهر النتائج؟',
++    description: 'تصل النتائج إلى المدرسة أولاً، ثم تشارك المدرسة التقرير الفردي مع أولياء الأمور.',
++    points: [
++      { title: 'الصف الثالث', description: 'يخطط EQAO لإصدار نتائج الطلاب الفردية قبل نهاية سبتمبر 2027.' },
++      { title: 'الصف السادس', description: 'تصل التقارير الفردية عادةً في خريف العام الدراسي التالي. اسألوا المدرسة عن الموعد.' },
++      { title: 'الصف التاسع', description: 'يكون التقرير جاهزاً للمدرسة عادةً بعد وقت قصير من إكمال الجلستين. اسألوا معلم الرياضيات متى يمكنكم الاطلاع عليه.' },
++    ],
++  },
++  tutoringApproach: {
++    eyebrow: 'كيف تساعدون في البيت',
++    title: 'أربع عادات بسيطة قبل تقييم EQAO',
++    description: 'التدريب القصير في معظم الأيام أسهل على الطفل من الجلسات الطويلة قبل التقييم مباشرة.',
++    features: [
++      { title: 'اقرؤوا معاً وتحدثوا عمّا قرأتم', description: 'اقرؤوا بضع دقائق كل يوم، ثم اسألوا طفلكم عمّا حدث ولماذا.' },
++      { title: 'كتابة جملتين أو ثلاث', description: 'اطلبوا إجابة كتابية قصيرة عن النص بجمل كاملة.' },
++      { title: 'مسألة كلامية واحدة في كل مرة', description: 'تدربوا على الحقائق العددية ومسألة كلامية واحدة، واطلبوا من طفلكم شرح الخطوات.' },
++      { title: 'الصف التاسع: ابدؤوا بأصعب الموضوعات', description: 'راجعوا أولاً الموضوعات الأصعب على ابنكم أو ابنتكم، قبل مواعيد التقييم بوقت كافٍ.' },
++    ],
++  },
++  growth: {
++    whatsappPageName: 'المدونة: دليل تقييم EQAO',
++    course: 'الاستعداد لتقييم EQAO',
++    primaryActionLabel: 'احجزوا حصة تجريبية مجانية لمدة 60 دقيقة',
++  },
++  faqs: [
++    { question: 'متى يُجرى تقييم EQAO في 2027؟', answer: 'الصفان الثالث والسادس: من 4 مايو إلى 8 يونيو 2027. رياضيات الصف التاسع: من 12 يناير إلى 5 فبراير 2027، أو من 8 إلى 30 يونيو 2027. تختار كل مدرسة أيامها ضمن هذه المواعيد.' },
++    { question: 'هل يُحتسب تقييم EQAO لرياضيات الصف التاسع في العلامة النهائية؟', answer: 'نعم. ابتداءً من 2026–2027 يمثل 20% من العلامة النهائية لمقرر رياضيات الصف التاسع (MTH1W).' },
++    { question: 'هل تظهر نتائج EQAO للصفين الثالث والسادس في بطاقة التقرير؟', answer: 'لا. لا تؤثر نتائج EQAO في علامات بطاقة التقرير في الصفين الثالث والسادس.' },
++    { question: 'هل يمكن لمدرس خاص مساعدة طفلي في الاستعداد لتقييم EQAO؟', answer: 'نعم. تقدم Success Path Mentors دروساً فردية أونلاين بالعربية والإنجليزية وفق منهج أونتاريو، مع حصة تجريبية مجانية مدتها 60 دقيقة لكل طالب جديد.' },
++  ],
++  relatedLinks: [
++    { title: 'دروس رياضيات الصف التاسع (MTH1W)', description: 'دعم فردي أونلاين لمقرر رياضيات الصف التاسع.', href: '/subjects/math/grade-9-math-mth1w', label: 'MTH1W رياضيات الصف التاسع' },
++    { title: 'دروس الرياضيات', description: 'دعم أونلاين في الرياضيات حسب الصف.', href: '/subjects/math', label: 'الرياضيات' },
++    { title: 'دروس خصوصية في أونتاريو', description: 'دروس فردية أونلاين لطلاب أونتاريو من الصف 1 إلى الصف 12.', href: '/locations/canada/ontario', label: 'دروس أونتاريو' },
++  ],
++};
++
+ export const blogGuides: Record<BlogGuideSlug, { en: SeoGapPageContent; ar: SeoGapPageContent }> = {
++  'eqao-parent-guide': { en: eqaoEn, ar: eqaoAr },
+   'mhf4u-study-plan': { en: mhf4uEn, ar: mhf4uAr },
+ };
+ 
+diff --git a/tests/blog-guides.test.mjs b/tests/blog-guides.test.mjs
+new file mode 100644
+index 0000000..e54d581
+--- /dev/null
++++ b/tests/blog-guides.test.mjs
+@@ -0,0 +1,42 @@
++import assert from 'node:assert/strict';
++import { readFileSync } from 'node:fs';
++import test from 'node:test';
++import { fileURLToPath } from 'node:url';
++import { createLoader } from './helpers/ts-loader.mjs';
++
++const root = fileURLToPath(new URL('../', import.meta.url));
++const { BLOG_GUIDE_SLUGS, blogGuides } = createLoader(root)('src/content/pages/blog-guides.ts');
++const sitemap = readFileSync(`${root}src/app/sitemap.ts`, 'utf8');
++
++const shapeOf = (value) => {
++  if (Array.isArray(value)) return value.map(shapeOf);
++  if (value && typeof value === 'object') {
++    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, shapeOf(item)]));
++  }
++  return typeof value;
++};
++
++for (const slug of BLOG_GUIDE_SLUGS) {
++  const { en, ar } = blogGuides[slug];
++
++  test(`BLOG GUIDE ${slug}: Arabic has the same sections as English`, () => {
++    assert.deepEqual(shapeOf(ar), shapeOf(en));
++    assert.notEqual(ar.seo.title, en.seo.title);
++    assert.notEqual(ar.hero.title, en.hero.title);
++  });
++
++  test(`BLOG GUIDE ${slug}: has a page and a sitemap entry`, () => {
++    const page = readFileSync(`${root}src/app/[locale]/(marketing)/blog/${slug}/page.tsx`, 'utf8');
++    assert.ok(page.includes(`const SLUG = '${slug}'`));
++    assert.ok(sitemap.includes(`'/blog/${slug}'`));
++  });
++}
++
++test('EQAO guide: English and Arabic give the same 2027 dates and mark weight', () => {
++  const { en, ar } = blogGuides['eqao-parent-guide'];
++  const digits = (text) => text.match(/\d+/g).map(Number).sort((a, b) => a - b);
++  en.hero.highlights.forEach((item, i) =>
++    assert.deepEqual(digits(ar.hero.highlights[i].value), digits(item.value)));
++  assert.match(en.overview.paragraphs[1], /20%/);
++  assert.match(ar.overview.paragraphs[1], /20%/);
++});

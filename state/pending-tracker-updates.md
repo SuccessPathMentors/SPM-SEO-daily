@@ -1,6 +1,6 @@
-# Rows waiting to go into the Google Sheet (one list, updated 27 Dec 2026)
+# Rows waiting to go into the Google Sheet (one list, updated 28 Dec 2026)
 
-This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 27 Dec (last edited 26 Dec): none of these rows are in it yet. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
+This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 28 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
 
 The Weekly Review rows for 14-20 Dec are separate, in `reports/weekly_2026-12-21_paste.md`.
 
@@ -18,6 +18,12 @@ Scheduled daily SEO run	No website or Google Ads changes. Search intent check do
 Scheduled daily SEO run	No website or Google Ads changes. Ontario school guide for Arabic-speaking families drafted (#79, Arabic first).	Renew prova1.net by 29 Dec if wanted; renew the business email; publish the EQAO guide before the Grade 9 tests start on 12 Jan.
 ```
 
+**Daily Tracker, row 24 (28 Dec), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. EQAO parent guide built as a page (EN + AR) and tested; waiting for approval.	Approve the EQAO guide before 12 Jan; renew the business email.
+```
+
 **Change Log, from the next free row (103)**
 
 ```
@@ -27,6 +33,7 @@ Scheduled daily SEO run	No website or Google Ads changes. Ontario school guide f
 2026-12-25	Scheduled daily run	Website / Security	No live change. Tested an update of Next.js 16.2.6 to 16.5.3 and related packages: 495 pages identical, same test results, critical alerts 3 to 0.	Hostinger alerts 20 to 23 Dec: 9 critical, 112 high	Known critical flaws closed	Claude	Waiting for approval	Abdallah approves; then push, check the live site and /register
 2026-12-26	Scheduled daily run	SEO / Email	No live change. Search intent check for 3 terms (#55); MHF4U page text fix ready (EN + AR). Hostinger emails say the business email plan for successpathmentors.net expired on 4 Dec.	Action #55; inbox check	Correct MHF4U facts; contact@ works again	Claude	Waiting for approval	Abdallah checks the email plan in Hostinger; approve the text fix
 2026-12-27	Scheduled daily run	Content	No live change. Ontario school guide for Arabic-speaking families drafted (Arabic first, then English).	Action #79, blog week 4	Fourth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
+2026-12-28	Scheduled daily run	Content	No live change. EQAO parent guide built as a website page (EN + AR), ready to push: reports/patches/2026-12-28-eqao-parent-guide.patch. All 6 open facts now answered from eqao.com and ontario.ca search extracts.	Action #75; Grade 9 tests start 12 Jan 2027	Guide can go live soon after a yes	Claude	Waiting for approval	Abdallah approves; open the source pages; push; request indexing
 ```
 
 **Actions**
@@ -38,16 +45,16 @@ Scheduled daily SEO run	No website or Google Ads changes. Ontario school guide f
 | 55 | 58 | In progress | 26 Dec: done with a US search tool; page types match for all 3 terms. Left: confirm in Google Ontario; MHF4U text fix needs approval. See reports/search-intent-check-2026-12-26.md. |
 | 56 | 59 | Not started | 24 Dec: the site sends conversion events only after a visitor accepts cookies, so Google Ads undercounts leads. Needs a decision. |
 | 68 | 71 | In progress | 23 Dec: all 36 /de pages have a self canonical and matching de/en/ar tags (local copy). Left: spot check on the live site. |
-| 75 | 78 | In progress | 23 Dec: 2026-27 dates found (Grades 3 and 6: 4 May to 8 Jun 2027; Grade 9: 12 Jan to 5 Feb and 8 to 30 Jun 2027). Left: open the source pages; author name (Q30). See drafts/75-eqao-fact-check.md. |
+| 75 | 78 | In progress | 28 Dec: page built and tested, EN + AR (reports/patches/2026-12-28-eqao-parent-guide.patch). Dates: Grades 3 and 6, 4 May to 8 Jun 2027; Grade 9, 12 Jan to 5 Feb and 8 to 30 Jun 2027. Grade 9 counts 20% from 2026-27 (ontario.ca). Needs OK and author choice (Q30). |
 | 76 | 79 | In progress | 23 Dec: draft EN + AR ready (drafts/76-mth1w-parent-guide.md). Needs OK, author name (Q30) and a fact check. |
 | 77 | 80 | In progress | 24 Dec: draft EN + AR ready (drafts/77-mhf4u-vs-mcv4u-guide.md). Needs OK, author name (Q30) and a fact check. |
 | 79 | 82 | In progress | 27 Dec: draft AR + EN ready (drafts/79-ontario-school-guide-arabic-families.md). Needs OK, author name (Q30) and a fact check. |
 | 89 | 92 | In progress | 23 Dec: 14 titles and metas correct in a local copy. Live check and indexing requests still to do. |
 | 94 | 97 | In progress | 23 Dec: WhatsApp button confirmed in a local copy (EN + AR). /register not tested. |
-| 95 (new) | 98 | In progress | Replace the outdated 70/30 marking text on MCV4U (EN + AR), Senior Chemistry and Senior Physics / On-page / Claude / High. Patch: reports/patches/2026-12-21-ontario-marking-rule.patch. Needs approval. |
-| 96 (new) | 99 | In progress | Website security update (Next.js 16.2.6 to 16.5.3) / Security / Claude / High. Patch: reports/patches/2026-12-25-nextjs-security-update.patch. Needs approval. |
-| 97 (new) | 100 | Not started | Business email plan for successpathmentors.net expired 4 Dec: renew if still expired, then test contact@ and europe@ / Email / Abdallah / High. |
-| 98 (new) | 101 | In progress | MHF4U page: correct the prerequisite wording, remove "ensuring students excel", add the free trial to the EN description / On-page / Claude / High. Patch: reports/patches/2026-12-26-mhf4u-page-text.patch. Needs approval. |
+| 100 (new) | 103 | In progress | Replace the outdated 70/30 marking text on MCV4U (EN + AR), Senior Chemistry and Senior Physics / On-page / Claude / High. Patch: reports/patches/2026-12-21-ontario-marking-rule.patch. Needs approval. |
+| 101 (new) | 104 | In progress | Website security update (Next.js 16.2.6 to 16.5.3) / Security / Claude / High. Patch: reports/patches/2026-12-25-nextjs-security-update.patch. Needs approval. |
+| 102 (new) | 105 | Not started | Business email plan for successpathmentors.net expired 4 Dec: renew if still expired, then test contact@ and europe@ / Email / Abdallah / High. |
+| 103 (new) | 106 | In progress | MHF4U page: correct the prerequisite wording, remove "ensuring students excel", add the free trial to the EN description / On-page / Claude / High. Patch: reports/patches/2026-12-26-mhf4u-page-text.patch. Needs approval. |
 
 **Site Audit, new row:** Breadcrumbs, missing field "item" (Search Console, 19 Dec). High. Fix pushed 22 Dec, commit 3e17db9.
 

@@ -125,3 +125,19 @@
 - Decided by: Abdallah
 - Reason: Many changes since 9 Dec keep restarting Google learning; sign-up path is broken, so results cannot be judged until it works
 - Review on: 2026-12-18
+
+## 2026-12-27: Use Waheed's Social Media + SEO sheet as a reference only; fold the useful parts into the tracker
+- Options: Separate copy; fold into Work Pack; ignore
+- Decided by: Abdallah
+- Reason: One tracker that enforces the rules
+- Review on: 2027-01-31
+
+## 2026-12-27: Trial wording for ads, site and posts: "Free 60-minute trial for every new student"
+- Options: Every new student; eligible new students only
+- Decided by: Abdallah
+- Reason: Confirms the 10 Dec decision
+
+## 2026-12-27: Hashtag limit per platform: postponed
+- Options: Waheed's limits; brand guide limit; decide later
+- Decided by: Abdallah
+- Reason: Not needed now; no hashtag posts are scheduled

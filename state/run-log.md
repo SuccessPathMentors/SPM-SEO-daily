@@ -87,3 +87,27 @@
     10. Make this repo private (Abdallah, in GitHub settings)? Yes / No
     11. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
     12. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver", "live2learn"? Yes / No
+
+- 2026-12-28 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (last edited 28 Dec, 02:39 UTC; Actions, Change Log, Decision Log, Daily Tracker, Questions), Gmail, website repo (no commits since 23 Dec). Tracker copies refreshed: 5 new actions (#95 to #99), 3 new decisions, 2 new tabs (Content Calendar, Rules Check).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`; our new actions there were renumbered #100 to #103 because #95 to #99 are now taken.
+  - Repo: continued from the 27 Dec run branch, which holds all earlier daily runs. `main` still has none of them.
+  - Built, not live: EQAO parent guide page, EN + AR (#75), `reports/patches/2026-12-28-eqao-parent-guide.patch` (applies to website commit fc7587f). Type check, lint and build pass; pages viewed in both languages. Full test suite: 851 pass, 17 fail; on 25 Dec it was 846 and 17, and none of the failures is about the blog.
+  - Facts: all 6 open EQAO points answered from search extracts of eqao.com and ontario.ca (`drafts/75-eqao-fact-check.md`). The pages themselves could not be opened here.
+  - Small point: two headings come from the shared page template ("Curriculum Units & Academic Expectations", "Questions About This Program") and are not ideal for this guide.
+  - Still open: business email plan expired 4 Dec, no renewal email found; prova1.net expires 29 Dec; Bing Places reminded again on 27 Dec to verify the listing (#42); this repo is still public.
+  - Google Ads: not opened. Tracker figures: no new days since 25 Dec (26 and 27 Dec are empty). Total since 9 Dec CA$325.99, 2 conversions.
+  - Approval list:
+    1. Publish the EQAO guide page (EN + AR) before 12 Jan? A) Yes, company as author, like the MHF4U guide; B) Yes, with a teacher's name (send name and 2-line bio); C) Yes with edits; D) No. A is suggested.
+    2. Business email: A) Renew it (Abdallah, in Hostinger); B) Stop using it and remove contact@ and europe@ from the site; C) Already renewed. A is suggested.
+    3. prova1.net, expires 29 Dec: A) Renew; B) Let it expire. It is not used in the website code.
+    4. Put the website security update live? A) Yes, Claude pushes it and someone checks the site; B) The developer does it; C) Wait. A or B is suggested.
+    5. Publish the other 3 guides (MTH1W, MHF4U vs MCV4U, Arabic-speaking families) after the fact checks? Yes / Yes with edits / No, one by one
+    6. Put the MHF4U text fix live (EN + AR)? Yes / Yes with edits / No
+    7. Replace the old 70/30 marking text after checking ontario.ca? Yes / No
+    8. Send lead clicks to Google without cookies when a visitor has not accepted? A) Yes, for visitors who have not chosen; B) Yes, also for visitors who declined; C) No. A is suggested; check the privacy policy wording first.
+    9. Merge this branch into main, so the next run starts from it? Yes / No
+    10. Make this repo private (Abdallah, in GitHub settings)? Yes / No
+    11. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
+    12. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver", "live2learn"? Yes / No
+    13. Give this daily run access to Search Console, GA4, the Sheet and the live site (or run it where a browser is available)? Yes / No
