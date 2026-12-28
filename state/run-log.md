@@ -111,3 +111,11 @@
     11. Who runs one test sign-up on /register (#87)? Abdallah / Developer / Claude in a session with a browser
     12. Google Ads negatives, one by one: "engvid", "learner com", "janis esl", "ishan malhi", "online tutoring companies", "schoolsolver", "live2learn"? Yes / No
     13. Give this daily run access to Search Console, GA4, the Sheet and the live site (or run it where a browser is available)? Yes / No
+
+- 2026-12-28 (weekly report, scheduled, about 14:40 UTC): PARTIAL.
+  - Read: live tracker, the team's trial follow-up sheet (counts only), Gmail, website commits, earlier run logs. Continued from the 28 Dec daily run branch.
+  - Result, 21 to 27 Dec: 2 trials logged (all sources; 5 the week before). Ads CA$118.98, 31 clicks, 2 conversions; 26 and 27 Dec missing from the tracker.
+  - Wrote `reports/weekly_2026-12-28.md` and a Gmail draft (not sent).
+  - Weekly Review tab NOT written (no Sheet editing tool); text is in `reports/weekly_2026-12-28_paste.md`.
+  - No access to Google Ads, Search Console, GA4 or the live site. No Ads or website changes.
+  - Approval list: 16 items in the Gmail draft; the public ones are in the report.
