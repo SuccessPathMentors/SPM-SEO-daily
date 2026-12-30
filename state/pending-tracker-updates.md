@@ -1,6 +1,6 @@
-# Rows waiting to go into the Google Sheet (one list, updated 28 Dec 2026)
+# Rows waiting to go into the Google Sheet (one list, updated 30 Dec 2026)
 
-This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 28 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
+This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 30 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
 
 The Weekly Review rows for 14-20 Dec are separate, in `reports/weekly_2026-12-21_paste.md`.
 
@@ -24,6 +24,18 @@ Scheduled daily SEO run	No website or Google Ads changes. Ontario school guide f
 Scheduled daily SEO run	No website or Google Ads changes. EQAO parent guide built as a page (EN + AR) and tested; waiting for approval.	Approve the EQAO guide before 12 Jan; renew the business email.
 ```
 
+**Daily Tracker, row 25 (29 Dec), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. EQAO guide text drafted a second time; the 28 Dec page version is the one to use.	Approve the EQAO guide before 12 Jan; renew the business email.
+```
+
+**Daily Tracker, row 26 (30 Dec), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. Link-tagging rule drafted (#95). prova1.net expired on 29 Dec.	Approve the EQAO guide before 12 Jan; decide on the WhatsApp source code; fill Ads figures for 26 to 29 Dec.
+```
+
 **Change Log, from the next free row (103)**
 
 ```
@@ -34,6 +46,7 @@ Scheduled daily SEO run	No website or Google Ads changes. EQAO parent guide buil
 2026-12-26	Scheduled daily run	SEO / Email	No live change. Search intent check for 3 terms (#55); MHF4U page text fix ready (EN + AR). Hostinger emails say the business email plan for successpathmentors.net expired on 4 Dec.	Action #55; inbox check	Correct MHF4U facts; contact@ works again	Claude	Waiting for approval	Abdallah checks the email plan in Hostinger; approve the text fix
 2026-12-27	Scheduled daily run	Content	No live change. Ontario school guide for Arabic-speaking families drafted (Arabic first, then English).	Action #79, blog week 4	Fourth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
 2026-12-28	Scheduled daily run	Content	No live change. EQAO parent guide built as a website page (EN + AR), ready to push: reports/patches/2026-12-28-eqao-parent-guide.patch. All 6 open facts now answered from eqao.com and ontario.ca search extracts.	Action #75; Grade 9 tests start 12 Jan 2027	Guide can go live soon after a yes	Claude	Waiting for approval	Abdallah approves; open the source pages; push; request indexing
+2026-12-30	Scheduled daily run	Tracking	No live change. Link-tagging rule drafted for social, email and ad links (repo drafts/95-link-tagging-rule.md).	Action #95; no UTM rule existed	GA4 can show which post or email brought a visit	Claude	Waiting for approval	Abdallah approves; check auto-tagging in Google Ads (read-only)
 ```
 
 **Actions**
@@ -51,6 +64,7 @@ Scheduled daily SEO run	No website or Google Ads changes. EQAO parent guide buil
 | 79 | 82 | In progress | 27 Dec: draft AR + EN ready (drafts/79-ontario-school-guide-arabic-families.md). Needs OK, author name (Q30) and a fact check. |
 | 89 | 92 | In progress | 23 Dec: 14 titles and metas correct in a local copy. Live check and indexing requests still to do. |
 | 94 | 97 | In progress | 23 Dec: WhatsApp button confirmed in a local copy (EN + AR). /register not tested. |
+| 95 | 98 | In progress | 30 Dec: rule drafted (drafts/95-link-tagging-rule.md). Left: approval, and a read-only check that auto-tagging is on. |
 | 100 (new) | 103 | In progress | Replace the outdated 70/30 marking text on MCV4U (EN + AR), Senior Chemistry and Senior Physics / On-page / Claude / High. Patch: reports/patches/2026-12-21-ontario-marking-rule.patch. Needs approval. |
 | 101 (new) | 104 | In progress | Website security update (Next.js 16.2.6 to 16.5.3) / Security / Claude / High. Patch: reports/patches/2026-12-25-nextjs-security-update.patch. Needs approval. |
 | 102 (new) | 105 | Not started | Business email plan for successpathmentors.net expired 4 Dec: renew if still expired, then test contact@ and europe@ / Email / Abdallah / High. |

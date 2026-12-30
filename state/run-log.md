@@ -119,3 +119,16 @@
   - Weekly Review tab NOT written (no Sheet editing tool); text is in `reports/weekly_2026-12-28_paste.md`.
   - No access to Google Ads, Search Console, GA4 or the live site. No Ads or website changes.
   - Approval list: 16 items in the Gmail draft; the public ones are in the report.
+- 2026-12-29: PARTIAL. Read the tracker (99 actions) and Gmail. Drafted the EQAO guide EN + AR (#75, `drafts/eqao-parent-guide.md`), not published. NOT done: Search Console, indexing requests, GA4, Bing (no connector or browser in this session); live-site checks (successpathmentors.net blocked by the environment's network settings); tracker update (Drive connector cannot edit cells; rows saved in `state/pending-tracker-rows.md`); `state/` re-sync (held because this repo is public). Google Ads not touched.
+
+- 2026-12-30 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (99 actions; no edit since 28 Dec, 02:39 UTC, so the copies in `tracker/` and `state/` are current), Gmail, website repo (no commits since 23 Dec).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`.
+  - Repo: joined the 28 Dec branches and the 29 Dec branch here. The 29 Dec run had started from `main` and drafted the EQAO guide a second time; the 28 Dec version (page built and tested) is kept. The 29 Dec text is still on its own branch (commit 82508b3).
+  - Done: link-tagging rule drafted (#95), `drafts/95-link-tagging-rule.md`. Read-only code check: redirects seen in `src/proxy.ts` keep link tags; the WhatsApp trial message does not say where the visitor came from.
+  - Found: prova1.net expired on 29 Dec; Hostinger says it can be renewed at no extra cost until 28 Jan 2027. Still open: business email plan (expired 4 Dec, no renewal email found), Bing Places verification (reminded again 29 Dec).
+  - Google Ads: not opened. The tracker has no Ads figures for 26 to 29 Dec. Next read-only check: Thu 31 Dec.
+  - Approval list: same open items as 28 Dec (above), with these changes:
+    1. prova1.net has now expired: A) Renew by 28 Jan; B) Let it go. The website code does not use it.
+    2. NEW: add a short source code to the website's WhatsApp trial message (EN + AR), so the team can see which trials came from ads? A) Yes, Claude prepares it for review (suggested); B) No.
+    3. NEW: approve the link-tagging rule for social and email links? A) Yes (suggested); B) Yes with edits; C) No. No Google Ads link changes are part of this.
