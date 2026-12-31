@@ -132,3 +132,16 @@
     1. prova1.net has now expired: A) Renew by 28 Jan; B) Let it go. The website code does not use it.
     2. NEW: add a short source code to the website's WhatsApp trial message (EN + AR), so the team can see which trials came from ads? A) Yes, Claude prepares it for review (suggested); B) No.
     3. NEW: approve the link-tagging rule for social and email links? A) Yes (suggested); B) Yes with edits; C) No. No Google Ads link changes are part of this.
+
+- 2026-12-31 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (99 actions; last edited 28 Dec, 02:39 UTC, so the copies here are current), Gmail previews of the last 3 days, website repo (no commits since 23 Dec).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`.
+  - Repo: this run started from `main` again; the 30 Dec branch was joined here, so this branch holds all earlier runs.
+  - Draft, not published: French Immersion guide EN + AR (#78), `drafts/78-french-immersion-guide.md`.
+  - Checked in the code only: the LMS works only at its secure address since 29 Dec. Website sign-up and phone codes already use it. Portal login and password reset depend on a Hostinger setting that cannot be seen here. /register was not tested.
+  - Patches: security update, EQAO guide, MHF4U text and marking text still apply to the website's current main, each on its own.
+  - Google Ads: not opened (rule for this run). The tracker has no Ads figures from 26 Dec on. The Thursday read-only check is due today and is not covered by this run.
+  - Approval list: same open items as 28 and 30 Dec, plus:
+    1. NEW: publish the French Immersion guide after the fact check? Yes / Yes with edits / No
+    2. Most urgent: the EQAO guide page, before Grade 9 tests start on 12 Jan. A) Yes, company as author (suggested); B) Yes, with a teacher's name; C) Yes with edits; D) No.
+    3. Merge this branch into `main`, so runs stop starting from the 21 Dec version? Yes (suggested) / No

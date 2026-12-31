@@ -1,6 +1,6 @@
-# Rows waiting to go into the Google Sheet (one list, updated 30 Dec 2026)
+# Rows waiting to go into the Google Sheet (one list, updated 31 Dec 2026)
 
-This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 30 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
+This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 31 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
 
 The Weekly Review rows for 14-20 Dec are separate, in `reports/weekly_2026-12-21_paste.md`.
 
@@ -36,6 +36,12 @@ Scheduled daily SEO run	No website or Google Ads changes. EQAO guide text drafte
 Scheduled daily SEO run	No website or Google Ads changes. Link-tagging rule drafted (#95). prova1.net expired on 29 Dec.	Approve the EQAO guide before 12 Jan; decide on the WhatsApp source code; fill Ads figures for 26 to 29 Dec.
 ```
 
+**Daily Tracker, row 27 (31 Dec), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. French Immersion guide drafted (#78). LMS address change of 29 Dec checked in the website code.	Approve the EQAO guide before 12 Jan; fill Ads figures for 26 to 30 Dec; Thursday Ads check still to do.
+```
+
 **Change Log, from the next free row (103)**
 
 ```
@@ -47,6 +53,7 @@ Scheduled daily SEO run	No website or Google Ads changes. Link-tagging rule draf
 2026-12-27	Scheduled daily run	Content	No live change. Ontario school guide for Arabic-speaking families drafted (Arabic first, then English).	Action #79, blog week 4	Fourth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
 2026-12-28	Scheduled daily run	Content	No live change. EQAO parent guide built as a website page (EN + AR), ready to push: reports/patches/2026-12-28-eqao-parent-guide.patch. All 6 open facts now answered from eqao.com and ontario.ca search extracts.	Action #75; Grade 9 tests start 12 Jan 2027	Guide can go live soon after a yes	Claude	Waiting for approval	Abdallah approves; open the source pages; push; request indexing
 2026-12-30	Scheduled daily run	Tracking	No live change. Link-tagging rule drafted for social, email and ad links (repo drafts/95-link-tagging-rule.md).	Action #95; no UTM rule existed	GA4 can show which post or email brought a visit	Claude	Waiting for approval	Abdallah approves; check auto-tagging in Google Ads (read-only)
+2026-12-31	Scheduled daily run	Content / Website	No live change. French Immersion guide drafted (EN + AR). Code check: website sign-up already uses the secure LMS address.	Action #78; LMS moved to its secure address only on 29 Dec	Fifth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
 ```
 
 **Actions**
@@ -61,7 +68,9 @@ Scheduled daily SEO run	No website or Google Ads changes. Link-tagging rule draf
 | 75 | 78 | In progress | 28 Dec: page built and tested, EN + AR (reports/patches/2026-12-28-eqao-parent-guide.patch). Dates: Grades 3 and 6, 4 May to 8 Jun 2027; Grade 9, 12 Jan to 5 Feb and 8 to 30 Jun 2027. Grade 9 counts 20% from 2026-27 (ontario.ca). Needs OK and author choice (Q30). |
 | 76 | 79 | In progress | 23 Dec: draft EN + AR ready (drafts/76-mth1w-parent-guide.md). Needs OK, author name (Q30) and a fact check. |
 | 77 | 80 | In progress | 24 Dec: draft EN + AR ready (drafts/77-mhf4u-vs-mcv4u-guide.md). Needs OK, author name (Q30) and a fact check. |
+| 78 | 81 | In progress | 31 Dec: draft EN + AR ready (drafts/78-french-immersion-guide.md). Needs OK, author name (Q30) and a fact check. |
 | 79 | 82 | In progress | 27 Dec: draft AR + EN ready (drafts/79-ontario-school-guide-arabic-families.md). Needs OK, author name (Q30) and a fact check. |
+| 87 | 90 | In progress | 31 Dec: LMS works only at its secure address since 29 Dec. In the website code, sign-up and phone codes already use it. Portal login and password reset need PORTAL_AUTH_API_BASE_URL (or NEXT_PUBLIC_API_BASE_URL) in Hostinger to start with https; value not visible to Claude. Full sign-up still not tested. |
 | 89 | 92 | In progress | 23 Dec: 14 titles and metas correct in a local copy. Live check and indexing requests still to do. |
 | 94 | 97 | In progress | 23 Dec: WhatsApp button confirmed in a local copy (EN + AR). /register not tested. |
 | 95 | 98 | In progress | 30 Dec: rule drafted (drafts/95-link-tagging-rule.md). Left: approval, and a read-only check that auto-tagging is on. |
