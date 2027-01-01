@@ -145,3 +145,19 @@
     1. NEW: publish the French Immersion guide after the fact check? Yes / Yes with edits / No
     2. Most urgent: the EQAO guide page, before Grade 9 tests start on 12 Jan. A) Yes, company as author (suggested); B) Yes, with a teacher's name; C) Yes with edits; D) No.
     3. Merge this branch into `main`, so runs stop starting from the 21 Dec version? Yes (suggested) / No
+
+- 2027-01-01 (daily, scheduled): PARTLY DONE.
+  - Read: tracker (99 actions; last edited 28 Dec, 02:39 UTC, so the copies here are current), Gmail previews, website repo (no commits since 23 Dec).
+  - Not done, no access: Search Console, GA4, Bing, live site, indexing requests, writing to the Google Sheet. Rows are in `state/pending-tracker-updates.md`.
+  - Repo: this run started from `main` again; the 31 Dec branch was joined here, so this branch holds all earlier runs.
+  - Done: keyword-to-page map for all 39 keywords (#96), `drafts/96-keyword-page-map.csv`. 7 target pages in the tracker were out of date (for example MHF4U, MCV4U and MDM4U now have their own pages). Pages were checked against the 21 Dec page list, not the live site. Ad groups are suggestions.
+  - Done: wording check of the guide drafts and the EQAO page (#99): no problems found by a pattern search.
+  - EQAO facts searched again: dates and the 20% rule match the built page. The official pages still could not be opened here.
+  - Found: `llms.txt` links the Ontario curriculum page by its old, redirected address. Small fix, not made.
+  - Patches: all 4 still apply to the website's current main, each on its own.
+  - Google Ads: not opened (rule for this run). The tracker has no Ads figures from 26 Dec on, so the 28 and 31 Dec checks are not recorded there.
+  - Approval list: same open items as 28, 30 and 31 Dec, plus:
+    1. Most urgent: the EQAO guide page, before Grade 9 tests start on 12 Jan. A) Yes, company as author (suggested); B) Yes, with a teacher's name; C) Yes with edits; D) No.
+    2. NEW: which brand name goes on public pages and ads? Rules Check #12 says Mustafa Academy; AGENTS.md and the website use Success Path Mentors. A) Success Path Mentors (suggested for the website); B) Mustafa Academy; C) Both.
+    3. Merge this branch into `main`, so runs stop starting from the 21 Dec version? Yes (suggested) / No
+    4. This repo is still public. Make it private (Abdallah, in GitHub settings)? Yes (suggested) / No

@@ -1,6 +1,6 @@
-# Rows waiting to go into the Google Sheet (one list, updated 31 Dec 2026)
+# Rows waiting to go into the Google Sheet (one list, updated 1 Jan 2027)
 
-This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 31 Dec (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
+This replaces the separate lists from 21, 22 and 23 Dec. Checked against the tracker on 1 Jan (last edited 28 Dec, 02:39 UTC): none of these rows are in it yet. Another session added Actions #95 to #99 on 27 Dec, so the new actions below are now #100 to #103. The last filled Change Log row was 102. Re-read the next free row before writing, verify after, then empty this file. For Actions, add the note to the end of Notes; do not replace it.
 
 The Weekly Review rows for 14-20 Dec are separate, in `reports/weekly_2026-12-21_paste.md`.
 
@@ -42,6 +42,12 @@ Scheduled daily SEO run	No website or Google Ads changes. Link-tagging rule draf
 Scheduled daily SEO run	No website or Google Ads changes. French Immersion guide drafted (#78). LMS address change of 29 Dec checked in the website code.	Approve the EQAO guide before 12 Jan; fill Ads figures for 26 to 30 Dec; Thursday Ads check still to do.
 ```
 
+**Daily Tracker, row 28 (1 Jan), columns C-E**
+
+```
+Scheduled daily SEO run	No website or Google Ads changes. Keyword-to-page map filled for all 39 keywords (#96). Wording check of the guide drafts (#99).	Approve the EQAO guide before 12 Jan; fill Ads figures from 26 Dec; merge the run branch into main.
+```
+
 **Change Log, from the next free row (103)**
 
 ```
@@ -54,6 +60,7 @@ Scheduled daily SEO run	No website or Google Ads changes. French Immersion guide
 2026-12-28	Scheduled daily run	Content	No live change. EQAO parent guide built as a website page (EN + AR), ready to push: reports/patches/2026-12-28-eqao-parent-guide.patch. All 6 open facts now answered from eqao.com and ontario.ca search extracts.	Action #75; Grade 9 tests start 12 Jan 2027	Guide can go live soon after a yes	Claude	Waiting for approval	Abdallah approves; open the source pages; push; request indexing
 2026-12-30	Scheduled daily run	Tracking	No live change. Link-tagging rule drafted for social, email and ad links (repo drafts/95-link-tagging-rule.md).	Action #95; no UTM rule existed	GA4 can show which post or email brought a visit	Claude	Waiting for approval	Abdallah approves; check auto-tagging in Google Ads (read-only)
 2026-12-31	Scheduled daily run	Content / Website	No live change. French Immersion guide drafted (EN + AR). Code check: website sign-up already uses the secure LMS address.	Action #78; LMS moved to its secure address only on 29 Dec	Fifth guide ready for approval	Claude	Waiting for approval	Fact check, author name (Q30), then publish
+2027-01-01	Scheduled daily run	SEO / Keywords	No live change. Keyword-to-page map for 39 keywords (repo drafts/96-keyword-page-map.csv); 7 target pages corrected. Wording check of the guide drafts: no problems found.	Actions #96 and #99	Each keyword points to one real page	Claude	Done	Paste columns H and O to U; confirm ad groups at the next Ads check
 ```
 
 **Actions**
@@ -74,6 +81,8 @@ Scheduled daily SEO run	No website or Google Ads changes. French Immersion guide
 | 89 | 92 | In progress | 23 Dec: 14 titles and metas correct in a local copy. Live check and indexing requests still to do. |
 | 94 | 97 | In progress | 23 Dec: WhatsApp button confirmed in a local copy (EN + AR). /register not tested. |
 | 95 | 98 | In progress | 30 Dec: rule drafted (drafts/95-link-tagging-rule.md). Left: approval, and a read-only check that auto-tagging is on. |
+| 96 | 99 | In progress | 1 Jan: columns O to U prepared for all 39 keywords (drafts/96-keyword-page-map.csv). Ad group and match type are suggestions. Left: paste, compare with the live account, confirm which page the ads open. |
+| 99 | 102 | In progress | 1 Jan: guide drafts and the EQAO page checked for exclamation marks, emoji, K-12, guarantees, placeholders and trial wording: no problems found. Left: live ads, and the brand name question (Rules Check #12). |
 | 100 (new) | 103 | In progress | Replace the outdated 70/30 marking text on MCV4U (EN + AR), Senior Chemistry and Senior Physics / On-page / Claude / High. Patch: reports/patches/2026-12-21-ontario-marking-rule.patch. Needs approval. |
 | 101 (new) | 104 | In progress | Website security update (Next.js 16.2.6 to 16.5.3) / Security / Claude / High. Patch: reports/patches/2026-12-25-nextjs-security-update.patch. Needs approval. |
 | 102 (new) | 105 | Not started | Business email plan for successpathmentors.net expired 4 Dec: renew if still expired, then test contact@ and europe@ / Email / Abdallah / High. |
@@ -82,3 +91,5 @@ Scheduled daily SEO run	No website or Google Ads changes. French Immersion guide
 **Site Audit, new row:** Breadcrumbs, missing field "item" (Search Console, 19 Dec). High. Fix pushed 22 Dec, commit 3e17db9.
 
 **Site Audit, new row:** Outdated website packages (Hostinger scan, 23 Dec: 9 critical, 112 high). High. Update tested 25 Dec, waiting for approval.
+
+**Keyword Research, columns O to U (rows 5 to 43):** paste from `drafts/96-keyword-page-map.csv`, skipping its first two columns. Column H (page that should rank) also needs these 7 corrections: row 5 mhf4u: /en/subjects/math/grade-12-advanced-functions-mhf4u; row 6 mcv4u: /en/subjects/math/grade-12-calculus-vectors-mcv4u; row 7 advanced functions: /en/subjects/math/grade-12-advanced-functions-mhf4u; row 8 mdm4u: /en/subjects/math/grade-12-data-management-mdm4u; row 12 ontario curriculum: /en/curriculum/ontario; row 35 science tutor: /en/subjects/general-science; row 37 calculus tutor: /en/subjects/math/grade-12-calculus-vectors-mcv4u.
